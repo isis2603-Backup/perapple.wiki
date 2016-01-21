@@ -13,4 +13,4 @@
 * Caso 5 (Camilo Mendoza)
 
 
-* Caso 6 (Maria Camila Remolina)
+* Agregar Evento a Itinerario (Maria Camila Remolina)
