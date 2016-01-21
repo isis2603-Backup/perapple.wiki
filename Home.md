@@ -1,4 +1,4 @@
-### **Bienvenidos a la wiki de PERAPPLE**
+# **Bienvenidos a la wiki de PERAPPLE**
 
 ## Integrantes:
 
