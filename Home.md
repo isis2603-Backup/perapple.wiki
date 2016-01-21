@@ -1,6 +1,6 @@
 ### **Bienvenidos a la wiki de PERAPPLE**
 
-## **Integrantes: **
+## Integrantes:
 
 * Althviz, Daniel
 * Dalel, Esteban (Líder)
