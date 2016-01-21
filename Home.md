@@ -1,8 +1,10 @@
-Bienvenidos a la wiki de perapple
-perapple está conformado por:
-Althviz, Daniel
-Dalel, Esteban
-Galvis, Nicolás
-Gonzáles, Harold
-Mendoza, Camilo
-Remolina, Maria Camila
+### **Bienvenidos a la wiki de PERAPPLE**
+
+## **Integrantes: **
+
+* Althviz, Daniel
+* Dalel, Esteban (Líder)
+* Galvis, Nicolás
+* Gonzáles, Harold
+* Mendoza, Camilo
+* Remolina, Maria Camila
