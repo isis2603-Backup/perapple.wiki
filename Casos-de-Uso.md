@@ -1,5 +1,4 @@
-* Crear usuario (Daniel Althviz)
-
+* Crear viajero (Daniel Althviz)
 
 
 * Caso 2 (Esteban Dalel)
