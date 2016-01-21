@@ -1,0 +1,1 @@
+Estos son los perfiles de los integrantes:
