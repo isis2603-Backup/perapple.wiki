@@ -24,7 +24,7 @@
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Definir itinerario.                                                            |
 |Actor:                    | Usuario.                                                                       |
-|Resumen:                  | El usuario puede organizar varios itinerarios identificandolos con un nombre en los cuales establece el rango de fechas y la(s) ciudad(es) a la(s) que desea viajar y su(s) evento(s)           | 
+|Resumen:                  | El usuario puede organizar varios itinerarios identificandolos con un nombre, debe definir el rango de fechas y la(s) ciudad(es) a la(s) que desea viajar y su(s) evento(s)                    | 
 |Precondición:             | El usuario debe estar registrado y logeado.                                    |
 |Curso básico de eventos:  | 1.El usuario le coloca un nombre al itinerario                                 |
 |                          | 2.El usuario define el rango de fechas en las que quiere viajar.               |
