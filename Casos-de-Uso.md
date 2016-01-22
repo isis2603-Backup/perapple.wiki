@@ -1,14 +1,16 @@
-* Calificar Viaje  (Daniel Althviz)
+* Calificar Evento o Sitio de Interés  (Daniel Althviz) :
 
-|Definicion Caso de Uso  | |
-|------------- | -------------|
-|Nombre caso de uso:  | Calificar Viaje|
-|Actor:  | Usuario|
-|Resumen:  | Un usuario que haya realizado el viaje planteado en algún itinerario |
-|Precondición:  | Usuario debe estar con sesión iniciada |
-|Curso básico de eventos:  | .... |
-|Poscondición:  | .... |
-Caminos de excepción: | .... |
+|Definicion Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Calificar Evento o Sitio de Interés.                                           |
+|Actor:                    | Usuario.                                                                       |
+|Resumen:                  | Un usuario que hubiera tenido en cuenta un determinado evento o sitio de interés dentro de su itinerario, puede dar una calificación y opinión del mismo.                                              |
+|Precondición:             | Usuario debe estar con sesión iniciada.                                        |
+|Curso básico de eventos:  | 1. El usuario selecciona el evento o sitio de interés a calificar.             |
+|                          | 2. El usuario introduce una calificación en una escala de 1 a 5.               |
+|                          | 3. El usuario introduce una breve descripción de su opinión del evento o sitio.| 
+|Poscondición:             | El evento o sitio de interés, fue calificado por el usuario.                   |
+|Caminos de excepción:     | El evento o sitio de interés a calificar pertenece a un itinerario aún en edición.|
 
 * Crear Usuario (Esteban Dalel)
 
