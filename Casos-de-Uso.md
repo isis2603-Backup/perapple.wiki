@@ -16,7 +16,7 @@ Caminos de excepción: | .... |
 * Caso 3 (Nicolás Galvis)
 
 
-* Caso 4 (Harold González)
+* Crear itinerario (Harold González)
 
 
 * Agregar sitio de interés a itinerario (Camilo Mendoza)
