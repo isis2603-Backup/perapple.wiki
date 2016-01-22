@@ -15,3 +15,5 @@
 [Casos de Uso](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Casos-de-Uso)
 
 [Diagrama UML](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Diagrama-UML)
+
+[Sobre los miembros](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Sobre-los-miembros)
