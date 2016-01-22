@@ -18,7 +18,19 @@
 * Caso 3 (Nicolás Galvis)
 
 
-* Crear itinerario (Harold González)
+* Crear itinerario (Harold González) :
+
+|Definicion Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Crear itinerario.                                                              |
+|Actor:                    | Usuario.                                                                       |
+|Resumen:                  |                                                                                |
+|Precondición:             |                                                                                |
+|Curso básico de eventos:  |                                                                                |
+|                          |                                                                                |
+|                          |                                                                                | 
+|Poscondición:             |                                                                                |
+|Caminos de excepción:     |                                                                                |
 
 
 * Agregar sitio de interés a itinerario (Camilo Mendoza)
