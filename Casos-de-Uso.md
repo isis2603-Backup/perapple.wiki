@@ -22,15 +22,18 @@
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Crear itinerario.                                                              |
+|Nombre caso de uso:       | Definir itinerario.                                                            |
 |Actor:                    | Usuario.                                                                       |
-|Resumen:                  |                                                                                |
-|Precondición:             |                                                                                |
-|Curso básico de eventos:  |                                                                                |
-|                          |                                                                                |
-|                          |                                                                                | 
-|Poscondición:             |                                                                                |
-|Caminos de excepción:     |                                                                                |
+|Resumen:                  | El usuario puede organizar varios itinerarios identificandolos con un nombre en los cuales establece el rango de fechas y la(s) ciudad(es) a la(s) que desea viajar y su(s) evento(s)           | 
+|Precondición:             | El usuario debe estar registrado y logeado.                                    |
+|Curso básico de eventos:  | 1.El usuario le coloca un nombre al itinerario                                 |
+|                          | 2.El usuario define el rango de fechas en las que quiere viajar.               |
+|                          | 3.El usuario selecciona la(s) ciudade(s) a la(s) que desea viajar y su(s) evento(s) que esten disponibles entre el rango de fechas indicado                                                         |
+|                          | 4. El usuario guarda su itinerario cuando esté listo                           |
+|Poscondición:             |  uno o más itinerarios organizados completamente por el usuario                |
+|Caminos de excepción:     | 1.La fecha de partida es anterior a la actual                                  |
+|                          | 2.La fecha de regreso es anterior a la actual                                  |
+|                          | 3.El evento seleccionado no se encuentra disponible entre el rago de fechas especificado                                                                                                |
 
 
 * Agregar sitio de interés a itinerario (Camilo Mendoza)
