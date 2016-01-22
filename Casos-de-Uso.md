@@ -18,7 +18,7 @@
 * Caso 3 (Nicolás Galvis)
 
 
-* Crear itinerario (Harold González) :
+* Definir itinerario (Harold González) :
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
