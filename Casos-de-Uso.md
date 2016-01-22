@@ -34,6 +34,7 @@
 |Caminos de excepción:     | 1.La fecha de partida es anterior a la actual                                  |
 |                          | 2.La fecha de regreso es anterior a la actual                                  |
 |                          | 3.El evento seleccionado no se encuentra disponible entre el rago de fechas especificado                                                                                                |
+|                          | 4.El itinerario no cuenta con al menos una ciudad                              |
 
 
 * Agregar sitio de interés a itinerario (Camilo Mendoza)
