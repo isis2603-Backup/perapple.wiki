@@ -1,0 +1,2 @@
+* Se tendrán dos branches en el repositorio: una master para presentar y una de desarrollo en la que se podrá experimentar. Esto para no dañar el producto y tener disponibilidad permanente.
+* Los crashes en código deben ser discutidos pos los miembros involucrados. En caso de no llegar a un acuerdo se pedirá la opinión del resto del equipo. En caso extremo de que el grupo completo no pueda decidir se recurrirá a una opinión de un experto externo, en este caso un monitor o profesor.
