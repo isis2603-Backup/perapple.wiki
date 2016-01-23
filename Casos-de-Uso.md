@@ -1,4 +1,4 @@
-* Calificar Evento o Sitio de Interés  (Daniel Althviz) :
+# Calificar Evento o Sitio de Interés  (Daniel Althviz) :
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
