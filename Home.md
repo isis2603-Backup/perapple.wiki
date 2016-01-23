@@ -6,7 +6,7 @@
 * Althviz, Daniel
 * Dalel, Esteban (Líder)
 * Galvis, Nicolás
-* Gonzáles, Harold
+* González, Harold
 * Mendoza, Camilo
 * Remolina, Maria Camila
 
