@@ -54,4 +54,17 @@
 |Caminos de excepción:     | 1. El sitio de interés ya se encuentra en el itinerario.|
 |                          | 2. El usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario.                              |
 
-* Agregar Evento a Itinerario (Maria Camila Remolina)
+* Agregar evento a itinerario (Maria Camila Remolina)
+
+|Definición Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Agregar evento a itinerario.                                                   |
+|Actor:                    | Usuario.                                                                       |
+|Resumen:                  | El usuario puede agregar un evento a determinado itinerario.                   | 
+|Precondición:             | El usuario debe estar registrado y logueado.                                   |
+|Curso básico de eventos:  | 1. El usuario busca un evento en alguna de las ciudades seleccionadas en su itinerario. |
+|                          | 2. El usuario agrega el evento a su itinerario.                                |
+|                          | 3. El usuario guarda los cambios realizados.                                   |
+|Poscondición:             | Un evento es agregado al itinerario.                                           |
+|Caminos de excepción:     | 1. El evento ya se encuentra en el itinerario.|
+|                          | 2. Las fechas del evento no se encuentran en el rango de fechas en que se visita la ciudad. |
