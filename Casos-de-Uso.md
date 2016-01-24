@@ -58,6 +58,8 @@
 
 * Agregar evento a itinerario (Maria Camila Remolina)
 
+![Diagrama](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/CasoDeUso_agregarEventoAItinerario.png?token=ADcQyITgvepNrSpHeJEKcEqwlIhiXRKvks5WrpoCwA%3D%3D)
+
 |Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Agregar evento a itinerario.                                                   |
