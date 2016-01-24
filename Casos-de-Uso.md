@@ -1,6 +1,6 @@
 * Calificar Evento o Sitio de Interés  (Daniel Althviz) :
 
-Calificar[[https://api.genmymodel.com/projects/_Rz3XkMLmEeWkXZVdRuuz2A/diagrams/_Rz_6ccLmEeWkXZVdRuuz2A/jpeg]]
+[[https://github.com/dalthviz/desarrollo/blob/master/calificar.jpg|alt=calificar]]
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
