@@ -1,5 +1,7 @@
 * Calificar Evento o Sitio de Interés  (Daniel Althviz) :
 
+Calificar[[https://api.genmymodel.com/projects/_Rz3XkMLmEeWkXZVdRuuz2A/diagrams/_Rz_6ccLmEeWkXZVdRuuz2A/jpeg]]
+
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Calificar Evento o Sitio de Interés.                                           |
