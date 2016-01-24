@@ -41,7 +41,7 @@
 
 * Agregar sitio de interés a itinerario (Camilo Mendoza)
 
-![](https://ab7364bac0a3139312f8e18b1da35842f55f6988.googledrive.com/host/0B3mPF7BRmQrVMEdnSUtzWkpZanM/)
+![Caso de uso](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/CasoDeUso_agregarSitioDeInteresAItinerario.png?raw=true)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
