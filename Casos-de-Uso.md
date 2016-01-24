@@ -25,7 +25,7 @@
 |Nombre caso de uso:       | Definir itinerario.                                                            |
 |Actor:                    | Usuario.                                                                       |
 |Resumen:                  | El usuario puede organizar varios itinerarios identificandolos con un nombre, debe definir el rango de fechas y la(s) ciudad(es) a la(s) que desea viajar y su(s) evento(s)                    | 
-|Precondición:             | El usuario debe estar registrado y logeado.                                    |
+|Precondición:             | El usuario debe estar registrado y logueado.                                    |
 |Curso básico de eventos:  | 1.El usuario le coloca un nombre al itinerario                                 |
 |                          | 2.El usuario define el rango de fechas en las que quiere viajar.               |
 |                          | 3.El usuario selecciona la(s) ciudade(s) a la(s) que desea viajar y su(s) evento(s) que esten disponibles entre el rango de fechas indicado                                                         |
@@ -33,11 +33,23 @@
 |Poscondición:             |  uno o más itinerarios organizados completamente por el usuario                |
 |Caminos de excepción:     | 1.La fecha de partida es anterior a la actual                                  |
 |                          | 2.La fecha de regreso es anterior a la actual                                  |
-|                          | 3.El evento seleccionado no se encuentra disponible entre el rago de fechas especificado                                                                                                |
+|                          | 3.El evento seleccionado no se encuentra disponible entre el rango de fechas especificado                                                                                                |
 |                          | 4.El itinerario no cuenta con al menos una ciudad                              |
 
 
 * Agregar sitio de interés a itinerario (Camilo Mendoza)
 
+|Definicion Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Agregar sitio de interés a itinerario.                                                            |
+|Actor:                    | Usuario.                                                                       |
+|Resumen:                  | El usuario puede agregar un sitio de interés a determinado itinerario                    | 
+|Precondición:             | El usuario debe estar registrado y logueado.                                    |
+|Curso básico de eventos:  | 1. El usuario busca un sitio de interés en alguna de las ciudades del itinerario seleccionado.                                 |
+|                          | 2. El usuario agrega el sitio de interés a su itinerario.               |
+|                          | 3. El usuario guarda los cambios realizados                                                         |
+|Poscondición:             |  Un sitio de interés es agregado al itinerario                |
+|Caminos de excepción:     | 1. El sitio de interés ya se encuentra en el itinerario|
+|                          | 2. El usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario                              |
 
 * Agregar Evento a Itinerario (Maria Camila Remolina)
