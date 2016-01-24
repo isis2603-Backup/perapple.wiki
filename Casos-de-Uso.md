@@ -41,6 +41,8 @@
 
 * Agregar sitio de interés a itinerario (Camilo Mendoza)
 
+![](https://ab7364bac0a3139312f8e18b1da35842f55f6988.googledrive.com/host/0B3mPF7BRmQrVMEdnSUtzWkpZanM/)
+
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Agregar sitio de interés a itinerario.                                                            |
