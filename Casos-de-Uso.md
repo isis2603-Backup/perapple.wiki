@@ -43,13 +43,13 @@
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Agregar sitio de interés a itinerario.                                                            |
 |Actor:                    | Usuario.                                                                       |
-|Resumen:                  | El usuario puede agregar un sitio de interés a determinado itinerario                    | 
+|Resumen:                  | El usuario puede agregar un sitio de interés a determinado itinerario.                    | 
 |Precondición:             | El usuario debe estar registrado y logueado.                                    |
 |Curso básico de eventos:  | 1. El usuario busca un sitio de interés en alguna de las ciudades del itinerario seleccionado.                                 |
 |                          | 2. El usuario agrega el sitio de interés a su itinerario.               |
-|                          | 3. El usuario guarda los cambios realizados                                                         |
-|Poscondición:             |  Un sitio de interés es agregado al itinerario                |
-|Caminos de excepción:     | 1. El sitio de interés ya se encuentra en el itinerario|
-|                          | 2. El usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario                              |
+|                          | 3. El usuario guarda los cambios realizados.                                                         |
+|Poscondición:             |  Un sitio de interés es agregado al itinerario.                |
+|Caminos de excepción:     | 1. El sitio de interés ya se encuentra en el itinerario.|
+|                          | 2. El usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario.                              |
 
 * Agregar Evento a Itinerario (Maria Camila Remolina)
