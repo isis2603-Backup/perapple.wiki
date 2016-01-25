@@ -17,7 +17,20 @@
 * Crear Usuario (Esteban Dalel)
 
 
-* Caso 3 (Nicolás Galvis)
+* Añadir ciudad a itinerario (Nicolás Galvis):
+|Definición Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Añadir ciudad a itinerario                                                     |
+|Actor:                    | Usuario.                                                                       |
+|Resumen:                  | Un usuario desea agregar una ciudad para visitar dentro de su itinerario                            |
+|Precondiciones:           | Usuario debe estar con sesión iniciada.                                        |
+|                          | Usuario debe tener itinerario creado                                           |
+|Curso básico de eventos:  | 1. El usuario busca la ciudad que desea visitar                                |
+|                          | 2. El usuario elige las fechas en las que va a visitar la ciudad               |
+|                          | 3. El usuario selecciona la ciudad para que haga parte de su itinerario        | 
+|Poscondición:             | La ciudad ha sido agregada al itinerario del usuario.                          |
+|Caminos de excepción:     | Las fechas seleccionadas de visitar a la ciudad no coinciden con las del itinerario.|
+|                          | La ciudad buscada no existe.                                                   |
 
 
 * Definir itinerario (Harold González) :
