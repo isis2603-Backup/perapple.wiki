@@ -18,11 +18,12 @@
 
 
 * Añadir ciudad a itinerario (Nicolás Galvis):
+
 |Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Añadir ciudad a itinerario                                                     |
 |Actor:                    | Usuario.                                                                       |
-|Resumen:                  | Un usuario desea agregar una ciudad para visitar dentro de su itinerario                            |
+|Resumen:                  | Un usuario desea agregar una ciudad para visitar dentro de su itinerario       |                     
 |Precondiciones:           | Usuario debe estar con sesión iniciada.                                        |
 |                          | Usuario debe tener itinerario creado                                           |
 |Curso básico de eventos:  | 1. El usuario busca la ciudad que desea visitar                                |
