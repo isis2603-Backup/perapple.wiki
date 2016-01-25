@@ -30,8 +30,8 @@
 |                          | 2. El usuario elige las fechas en las que va a visitar la ciudad               |
 |                          | 3. El usuario selecciona la ciudad para que haga parte de su itinerario        | 
 |Poscondición:             | La ciudad ha sido agregada al itinerario del usuario.                          |
-|Caminos de excepción:     | Las fechas seleccionadas de visitar a la ciudad no coinciden con las del itinerario.|
-|                          | La ciudad buscada no existe.                                                   |
+|Caminos de excepción:     | 1. Las fechas seleccionadas de visitar a la ciudad no coinciden con las del itinerario.|
+|                          | 2. La ciudad buscada no existe.                                                   |
 
 
 * Definir itinerario (Harold González) :
