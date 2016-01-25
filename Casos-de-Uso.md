@@ -38,6 +38,8 @@
 
 * Definir itinerario (Harold González) :
 
+![Caso de uso](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/Definir%20itinerario.jpg?token=AQARCaJ1uGxUCgjvLR9Kh5e4ib3r0NDWks5Wrq1GwA%3D%3D)
+
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Definir itinerario.                                                            |
