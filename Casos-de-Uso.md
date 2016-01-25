@@ -18,6 +18,8 @@
 
 
 * Añadir ciudad a itinerario (Nicolás Galvis):
+![Caso de uso](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/CasoDeUso_AgregarCiudadAItinerario.jpg?raw=true)
+
 
 |Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
