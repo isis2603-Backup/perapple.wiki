@@ -41,7 +41,7 @@
 
 * Definir itinerario (Harold González) :
 
-
+![](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/Definir%20itinerario%20V2.0.jpg?token=AQARCStiV86xxwQ1VwLvfwLT1Eo6Ohdxks5WsQSjwA%3D%3D)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
