@@ -54,10 +54,10 @@
 |                          | 3.El usuario selecciona la(s) ciudade(s) a la(s) que desea viajar y su(s) evento(s) que esten disponibles entre el rango de fechas indicado                                                         |
 |                          | 4. El usuario guarda su itinerario cuando esté listo                           |
 |Poscondición:             |  uno o más itinerarios organizados completamente por el usuario                |
-|Caminos de excepción:     | 1.La fecha de partida es anterior a la actual                                  |
-|                          | 2.La fecha de regreso es anterior a la actual                                  |
-|                          | 3.El evento seleccionado no se encuentra disponible entre el rango de fechas especificado                                                                                                |
-|                          | 4.El itinerario no cuenta con al menos una ciudad                              |
+|Caminos de excepción:     | 1.Se muestra la excepción "La fecha de partida es anterior a la actual" si la fecha de partida del caso 2 ya pasó.                               |
+|                          | 2. Se muestra la excepción "La fecha de regreso es anterior a la actual" si la fecha de partida del caso 2 ya pasó.                                |
+|                          | 3. Si el caso 3 falla se muestra la excepción "El evento seleccionado no se encuentra disponible entre el rango de fechas especificado o no pertenece a alguna de las ciudades elegidas" |
+|                          | 4.se muestra la excepción "El itinerario no cuenta con al menos una ciudad" si el caso 4 falla                            |
 
 
 * Agregar sitio de interés a itinerario (Camilo Mendoza)
