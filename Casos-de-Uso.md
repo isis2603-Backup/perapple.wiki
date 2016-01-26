@@ -41,12 +41,12 @@
 
 * Definir itinerario (Harold González) :
 
-![Caso de uso](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/Definir%20itinerario.jpg?token=AQARCaJ1uGxUCgjvLR9Kh5e4ib3r0NDWks5Wrq1GwA%3D%3D)
+
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Definir itinerario.                                                            |
-|Actor:                    | Usuario.                                                                       |
+|Actor:                    | Viajero.                                                                       |
 |Resumen:                  | El usuario puede organizar varios itinerarios identificandolos con un nombre, debe definir el rango de fechas y la(s) ciudad(es) a la(s) que desea viajar y su(s) evento(s)                    | 
 |Precondición:             | El usuario debe estar registrado y logueado.                                    |
 |Curso básico de eventos:  | 1.El usuario le coloca un nombre al itinerario                                 |
