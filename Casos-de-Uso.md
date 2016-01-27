@@ -19,7 +19,7 @@
 
 * Crear Usuario (Esteban Dalel)
 
-
+![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/CasoDeUso_CrearUsuario.jpg?raw=true)
 * Añadir ciudad a itinerario (Nicolás Galvis):
 
 ![Caso de uso](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/CasoDeUso_AgregarCiudadAItnierario.jpg?token=AQARCbQTGFwAM-CWoFCv9z2fWd2kMBGnks5Wrq4dwA%3D%3D)
