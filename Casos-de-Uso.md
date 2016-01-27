@@ -27,13 +27,13 @@
 |Actor:                    | Usuario No registrado.                                                            |
 |Resumen:                  | Un usuario que quiera usar el servicio creará una cuenta personal para ese fin                                           |
 |Precondición:             | Usuario puede estar con sesión iniciada.                                        |
-|Curso básico de eventos:  | 1. El usuario selecciona el evento o sitio de interés a calificar.             |
-|                          | 2. El sistema valida la posibilidad de calificación del evento o sitio de interés según su pertenencia a un itinerario del usuario finalizado.                                                      |
-|                          | 3. El usuario introduce una calificación en una escala de 1 a 5.               |
-|                          | 4. El usuario introduce una breve descripción de su opinión del evento o sitio.|
-|                          | 5. El sistema valida los datos introducidos y guarda la calificación para el evento o sitio de interés                                                                                            |
-|Poscondición:             | El evento o sitio de interés fue calificado por el usuario.                    |
-|Caminos de excepción:     | Paso 2: El evento o sitio de interés a calificar pertenece a un itinerario aún en edición. No se permite su calificación|
+|Curso básico de eventos:  | 1. El usuario selecciona la opción de crear cuenta.             |
+|                          | 2. El usuario introduce un correo.                                                    |
+|                          | 3. El sistema que este correo no esté en uso.              |
+|                          | 4. El usuario introduce una contraseña.|
+|                          | 5. El sistema valida que la contraseña coincida con la introducida antes.                                                          |
+|Poscondición:             | El usuario tiene una cuenta.                    |
+|Caminos de excepción:     | Paso 2: El correo introducido ya está en uso|
 |                          | El usuario cancela la operación de calificación.      
 
 * Añadir ciudad a itinerario (Nicolás Galvis):
