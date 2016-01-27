@@ -23,10 +23,10 @@
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Calificar Evento o Sitio de Interés.                                           |
-|Actor:                    | Usuario registrado.                                                            |
-|Resumen:                  | Un usuario que hubiera tenido en cuenta un determinado evento o sitio de interés dentro de su itinerario, puede dar una calificación y opinión del mismo.                                           |
-|Precondición:             | Usuario debe estar con sesión iniciada.                                        |
+|Nombre caso de uso:       | Crear Usuario Nuevo                                           |
+|Actor:                    | Usuario No registrado.                                                            |
+|Resumen:                  | Un usuario que quiera usar el servicio creará una cuenta personal para ese fin                                           |
+|Precondición:             | Usuario puede estar con sesión iniciada.                                        |
 |Curso básico de eventos:  | 1. El usuario selecciona el evento o sitio de interés a calificar.             |
 |                          | 2. El sistema valida la posibilidad de calificación del evento o sitio de interés según su pertenencia a un itinerario del usuario finalizado.                                                      |
 |                          | 3. El usuario introduce una calificación en una escala de 1 a 5.               |
