@@ -34,7 +34,9 @@
 |                          | 5. El sistema valida que la contraseña coincida con la introducida antes.                                                          |
 |Poscondición:             | El usuario tiene una cuenta.                    |
 |Caminos de excepción:     | Paso 2: El correo introducido ya está en uso|
-|                          | El usuario cancela la operación de calificación.      
+|                          | El usuario cancela la operación de calificación.   
+|                          | Paso 5: las contraseñas no coinciden|
+
 
 * Añadir ciudad a itinerario (Nicolás Galvis):
 
