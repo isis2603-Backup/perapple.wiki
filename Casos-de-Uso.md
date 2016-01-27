@@ -20,6 +20,22 @@
 * Crear Usuario (Esteban Dalel)
 
 ![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/CasoDeUso_CrearUsuario.jpg?raw=true)
+
+|Definicion Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Calificar Evento o Sitio de Interés.                                           |
+|Actor:                    | Usuario registrado.                                                            |
+|Resumen:                  | Un usuario que hubiera tenido en cuenta un determinado evento o sitio de interés dentro de su itinerario, puede dar una calificación y opinión del mismo.                                           |
+|Precondición:             | Usuario debe estar con sesión iniciada.                                        |
+|Curso básico de eventos:  | 1. El usuario selecciona el evento o sitio de interés a calificar.             |
+|                          | 2. El sistema valida la posibilidad de calificación del evento o sitio de interés según su pertenencia a un itinerario del usuario finalizado.                                                      |
+|                          | 3. El usuario introduce una calificación en una escala de 1 a 5.               |
+|                          | 4. El usuario introduce una breve descripción de su opinión del evento o sitio.|
+|                          | 5. El sistema valida los datos introducidos y guarda la calificación para el evento o sitio de interés                                                                                            |
+|Poscondición:             | El evento o sitio de interés fue calificado por el usuario.                    |
+|Caminos de excepción:     | Paso 2: El evento o sitio de interés a calificar pertenece a un itinerario aún en edición. No se permite su calificación|
+|                          | El usuario cancela la operación de calificación.      
+
 * Añadir ciudad a itinerario (Nicolás Galvis):
 
 ![Caso de uso](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/CasoDeUso_AgregarCiudadAItnierario.jpg?token=AQARCbQTGFwAM-CWoFCv9z2fWd2kMBGnks5Wrq4dwA%3D%3D)
