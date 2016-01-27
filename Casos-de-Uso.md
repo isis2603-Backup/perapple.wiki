@@ -30,11 +30,14 @@
 |Curso básico de eventos:  | 1. El usuario selecciona la opción de crear cuenta.             |
 |                          | 2. El usuario introduce un correo.                                                    |
 |                          | 3. El sistema que este correo no esté en uso.              |
-|                          | 4. El usuario introduce una contraseña.|
-|                          | 5. El sistema valida que la contraseña coincida con la introducida antes.                                                          |
+|                          | 4. El usuario introduce un Usuario.|
+|                          | 5. El sistema valida que el Usuario no esté en uso |
+|                          | 6. El usuario introduce una contraseña.|
+|                          | 7. El sistema valida que la contraseña coincida con la introducida antes.                                                          |
 |Poscondición:             | El usuario tiene una cuenta.                    |
 |Caminos de excepción:     | Paso 2: El correo introducido ya está en uso|
-|                          | El usuario cancela la operación de calificación.   
+|                          | El usuario cancela la operación.   
+|                          | Paso 4: el usuario ya está en uso.
 |                          | Paso 5: las contraseñas no coinciden|
 
 
