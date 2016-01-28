@@ -17,4 +17,6 @@
 
 *Mendoza, Camilo
 
+![UML Camilo Mendoza](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/UML_Mendoza.png)
+
 *Remolina, Maria Camila
