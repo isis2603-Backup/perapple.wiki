@@ -35,10 +35,10 @@
 |                          | 6. El usuario introduce una contraseña.|
 |                          | 7. El sistema valida que la contraseña coincida con la introducida antes.                                                          |
 |Poscondición:             | El usuario tiene una cuenta.                    |
-|Caminos de excepción:     | Paso 2: El correo introducido ya está en uso|
+|Caminos de excepción:     | Paso 2: El correo introducido ya está en uso. Debe introducir otro.|
 |                          | El usuario cancela la operación.   
-|                          | Paso 4: el usuario ya está en uso.
-|                          | Paso 5: las contraseñas no coinciden|
+|                          | Paso 4: el usuario ya está en uso. Debe escoger otro.
+|                          | Paso 5: las contraseñas no coinciden. Debe volver a escribirlas.|
 
 
 * Añadir ciudad a itinerario (Nicolás Galvis):
