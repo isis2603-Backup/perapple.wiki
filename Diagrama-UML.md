@@ -15,6 +15,8 @@
 
 *González, Harold
 
+![](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/UML-Harold.jpg?token=AQARCeiIYRfxYWJzzWo_Df9o8uFNPtGRks5Ws6qhwA%3D%3D)
+
 *Mendoza, Camilo
 
 ![UML Camilo Mendoza](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/UML_Mendoza.png)
