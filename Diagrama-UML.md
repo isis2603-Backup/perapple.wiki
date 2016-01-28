@@ -7,7 +7,7 @@
 
 *Althviz, Daniel
 
-![diagramaDAM]()
+![diagramaDAM](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/umlDAM.png)
 
 *Dalel, Esteban (Líder)
 
