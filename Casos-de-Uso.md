@@ -91,12 +91,14 @@
 |Actor:                    | Usuario.                                                                       |
 |Resumen:                  | El usuario puede agregar un sitio de interés a determinado itinerario.                    | 
 |Precondición:             | El usuario debe estar registrado y logueado.                                    |
-|Curso básico de eventos:  | 1. El usuario busca un sitio de interés en alguna de las ciudades del itinerario seleccionado.                                 |
-|                          | 2. El usuario agrega el sitio de interés a su itinerario.               |
-|                          | 3. El usuario guarda los cambios realizados.                                                         |
+|Curso básico de eventos:  | 1. El usuario busca un sitio de interés.                                 |
+|                          | 2. El sistema verifica que el sitio de interes se encuentre en alguna de las ciudades del itinerario.                                                         |
+|                          | 3. El usuario agrega el sitio de interés a su itinerario.               |
+|                          | 4. El sistema verifica que el sitio de interés no se encuentre ya en el itinerario en la misma fecha.                                                         |
+|                          | 5. El usuario guarda los cambios realizados.                                                         |
 |Poscondición:             |  Un sitio de interés es agregado al itinerario.                |
-|Caminos de excepción:     | 1. El sitio de interés ya se encuentra en el itinerario.|
-|                          | 2. El usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario.                              |
+|Caminos de excepción:     | 1. En el paso 4 si el sitio de interés ya se encuentra en el itinerario en la misma fecha se muestra un mensaje al usuario y se cancela la operación.|
+|                          | 2. En el paso 2 si el usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario se muestra un mensaje al usuario y se cancela la operación.                              |
 
 * Agregar evento a itinerario (Maria Camila Remolina)
 
