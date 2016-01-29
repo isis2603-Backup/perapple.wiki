@@ -22,3 +22,5 @@
 ![UML Camilo Mendoza](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/UML_Mendoza.png)
 
 *Remolina, Maria Camila
+
+![UML Individual Maria Camila](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/UMLIndividual_MariaCamila.png)
