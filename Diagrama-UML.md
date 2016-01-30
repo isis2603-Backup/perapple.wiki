@@ -13,6 +13,8 @@
 
 *Galvis, Nicolás
 
+![](https://api.genmymodel.com/projects/__d2YUMawEeWmANB_14dU0A/diagrams/__d2_Y8awEeWmANB_14dU0A/jpeg)
+
 *González, Harold
 
 ![](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/UML-Harold.jpg?token=AQARCeiIYRfxYWJzzWo_Df9o8uFNPtGRks5Ws6qhwA%3D%3D)
