@@ -19,7 +19,7 @@
 
 * Crear Usuario (Esteban Dalel)
 
-![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_crearUsuario.jpg)
+![](https://api.genmymodel.com/projects/_QABjgMhZEeWmANB_14dU0A/diagrams/_QAHqIshZEeWmANB_14dU0A/jpeg)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
