@@ -1,6 +1,6 @@
 * Calificar Evento o Sitio de Interés  (Daniel Althviz) :
 
-[[https://github.com/dalthviz/desarrollo/blob/master/calificar.jpg|alt=calificar]]
+![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_calificarEventoSitio.jpg)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
@@ -19,7 +19,7 @@
 
 * Crear Usuario (Esteban Dalel)
 
-![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/CasoDeUso_CrearUsuario.jpg?raw=true)
+![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_crearUsuario.jpg)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
@@ -41,13 +41,13 @@
 |                          | Paso 5: las contraseñas no coinciden. Debe volver a escribirlas.|
 
 
-* Añadir ciudad a itinerario (Nicolás Galvis):
+* Agregar ciudad a itinerario (Nicolás Galvis):
 
-![](https://api.genmymodel.com/projects/_BLKDcMLnEeWkXZVdRuuz2A/diagrams/_BLKqgcLnEeWkXZVdRuuz2A/jpeg)
+![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_agregarCiudadAItnierario.jpg)
 
 |Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Añadir ciudad a itinerario                                                     |
+|Nombre caso de uso:       | Agregar ciudad a itinerario                                                     |
 |Actor:                    | Usuario.                                                                       |
 |Resumen:                  | Un usuario desea agregar una ciudad para visitar dentro de su itinerario       |                     
 |Precondiciones:           | Usuario debe estar con sesión iniciada.                                        |
@@ -62,7 +62,7 @@
 
 * Definir itinerario (Harold González) :
 
-![](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/Definir%20itinerario%20V2.0.jpg?token=AQARCStiV86xxwQ1VwLvfwLT1Eo6Ohdxks5WsQSjwA%3D%3D)
+![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_definirItinerario.jpg)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
@@ -83,7 +83,7 @@
 
 * Agregar sitio de interés a itinerario (Camilo Mendoza)
 
-![Caso de uso](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/CasoDeUso_agregarSitioDeInteresAItinerario.png?raw=true)
+![Caso de uso](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_agregarSitioDeInteresAItinerario.png)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
