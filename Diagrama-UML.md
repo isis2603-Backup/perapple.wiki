@@ -2,13 +2,13 @@
 
 ##**Diagrama grupal**
 
-![](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/UML-Corregido.jpg?token=AQARCdePWeeorVPKwz7iUkRLNcsjBRThks5WtqRKwA%3D%3D)
+![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/UML/UMLGrupalCorregido.jpg)
 
 ##**Diagramas individuales**
 
 *Althviz, Daniel
 
-![diagramaDAM](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/umlDAM.png)
+![diagramaDAM](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/UML/UMLPersonal_Althviz.png)
 
 *Dalel, Esteban (Líder)
 
@@ -18,12 +18,12 @@
 
 *González, Harold
 
-![](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/UML-Harold.jpg?token=AQARCeiIYRfxYWJzzWo_Df9o8uFNPtGRks5Ws6qhwA%3D%3D)
+![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/UML/UMLPersonal_Gonzalez.jpg)
 
 *Mendoza, Camilo
 
-![UML Camilo Mendoza](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/UML_Mendoza.png)
+![UML Camilo Mendoza](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/UML/UMLPersonal_Mendoza.png)
 
 *Remolina, Maria Camila
 
-![UML Individual Maria Camila](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/imagenes_wiki/UMLIndividual_MariaCamila.png)
+![UML Individual Maria Camila](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/UML/UMLPersonal_Remolina.png)
