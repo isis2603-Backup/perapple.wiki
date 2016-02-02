@@ -1,4 +1,4 @@
-**[https://github.com/Uniandes-isis2603-201520/perapple/wiki](Home)**
+**[Home](https://github.com/Uniandes-isis2603-201520/perapple/wiki)**
 
 **Grupo:**
 
