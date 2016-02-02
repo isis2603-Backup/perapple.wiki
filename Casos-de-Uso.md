@@ -43,7 +43,7 @@
 
 * Agregar ciudad a itinerario (Nicolás Galvis):
 
-![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_agregarCiudadAItnierario.jpg)
+![](https://api.genmymodel.com/projects/_BLKDcMLnEeWkXZVdRuuz2A/diagrams/_BLKqgcLnEeWkXZVdRuuz2A/jpeg)
 
 |Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
