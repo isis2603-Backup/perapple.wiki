@@ -5,9 +5,9 @@
 * Althviz, Daniel
 * Dalel, Esteban (Líder)
 * Galvis, Nicolás
-* González, Harold
+* González, Harold (Líder de Diseño)
 * Mendoza, Camilo
-* Remolina, Maria Camila
+* Remolina, Maria Camila (Líder de Planeación)
 
 ![](https://pbs.twimg.com/media/CZfp60KWcAEFp9-.jpg)
 
