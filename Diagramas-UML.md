@@ -2,7 +2,7 @@
 
 ##**Diagrama grupal**
 
-![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/UML/UMLGrupalCorregido.jpg)
+![![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/UML/UMLGrupalCorregido.jpg)](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/wiki/imagenes/UML/UMLGrupalCorregido.jpg?token=ADcQyImWkPRnHnSxwK1CFtDWm9CHrBHoks5WuhFhwA%3D%3D)
 
 ##**Diagramas individuales**
 
