@@ -10,9 +10,9 @@
 
 ![diagramaDAM](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/UML/UMLPersonal_Althviz.png)
 
-*Dalel, Esteban (Líder)
+*Dalel, Esteban 
 
-![](https://raw.githubusercontent.com/Uniandes-isis2603-201520/perapple/master/imagenes_wiki/UML%20personal%20Dalel.jpg?token=AK_lxdxkHA0kLtAzvJbCMB_5doXVA1OMks5Wt5jfwA%3D%3D)
+![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/UML/UMLPersonal_Dalel.jpg)
 
 *Galvis, Nicolás
 
