@@ -1,8 +1,10 @@
-* Calificar Evento o Sitio de Interés  (Daniel Althviz) :
+####Se dividen por módulos:
 
-![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_calificarEventoSitio.jpg)
+##Modulo Ciudad
 
-|Definicion Caso de Uso    |                                                                                |
+![Ciudad](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/ciudad.png)
+
+|Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Calificar Evento o Sitio de Interés.                                           |
 |Actor:                    | Usuario registrado.                                                            |
@@ -17,9 +19,71 @@
 |Caminos de excepción:     | Paso 2: El evento o sitio de interés a calificar pertenece a un itinerario aún en edición. No se permite su calificación|
 |                          | El usuario cancela la operación de calificación.                               |
 
-* Crear Usuario (Esteban Dalel)
+|Definicion Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Agregar sitio de interés a itinerario.                                                            |
+|Actor:                    | Usuario.                                                                       |
+|Resumen:                  | El usuario puede agregar un sitio de interés a determinado itinerario.                    | 
+|Precondición:             | El usuario debe estar registrado y logueado.                                    |
+|Curso básico de eventos:  | 1. El usuario busca un sitio de interés.                                 |
+|                          | 2. El sistema verifica que el sitio de interes se encuentre en alguna de las ciudades del itinerario.                                                         |
+|                          | 3. El usuario agrega el sitio de interés a su itinerario.               |
+|                          | 4. El sistema verifica que el sitio de interés no se encuentre ya en el itinerario en la misma fecha.                                                         |
+|                          | 5. El usuario guarda los cambios realizados.                                                         |
+|Poscondición:             |  Un sitio de interés es agregado al itinerario.                |
+|Caminos de excepción:     | 1. En el paso 4 si el sitio de interés ya se encuentra en el itinerario en la misma fecha se muestra un mensaje al usuario y se cancela la operación.|
+|                          | 2. En el paso 2 si el usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario se muestra un mensaje al usuario y se cancela la operación.                              |
 
-![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_crearUsuario.jpg?raw=true)
+|Definición Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Agregar evento a itinerario.                                                   |
+|Actor:                    | Usuario.                                                                       |
+|Resumen:                  | El usuario puede agregar un evento a determinado itinerario.                   | 
+|Precondición:             | El usuario debe estar registrado y logueado.                                   |
+|Curso básico de eventos:  | 1. El usuario busca un evento en alguna de las ciudades seleccionadas en su itinerario. |
+|                          | 2. El usuario agrega el evento a su itinerario.                                |
+|                          | 3. El usuario guarda los cambios realizados.                                   |
+|Poscondición:             | Un evento es agregado al itinerario.                                           |
+|Caminos de excepción:     | 1. El evento ya se encuentra en el itinerario.|
+|                          | 2. Las fechas del evento no se encuentran en el rango de fechas en que se visita la ciudad. |
+
+##Modulo Itinerario
+
+![Itinerario](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/ciudad.png)
+
+|Definicion Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Crear itinerario.                                                              |
+|Actor:                    | Viajero.                                                                       |
+|Resumen:                  | El usuario puede organizar varios itinerarios identificandolos con un nombre, debe definir el rango de fechas y la(s) ciudad(es) a la(s) que desea viajar y su(s) evento(s)                    | 
+|Precondición:             | El usuario debe estar registrado y logueado.                                    |
+|Curso básico de eventos:  | 1.El usuario le coloca un nombre al itinerario                                 |
+|                          | 2.El usuario define el rango de fechas en las que quiere viajar.               |
+|                          | 3.El usuario selecciona la(s) ciudade(s) a la(s) que desea viajar y su(s) evento(s) que esten disponibles entre el rango de fechas indicado                                                         |
+|                          | 4. El usuario guarda su itinerario cuando esté listo                           |
+|Poscondición:             |  uno o más itinerarios organizados completamente por el usuario                |
+|Caminos de excepción:     | 1.Se muestra la excepción "La fecha de partida es anterior a la actual" si la fecha de partida del caso 2 ya pasó.                               |
+|                          | 2. Se muestra la excepción "La fecha de regreso es anterior a la actual" si la fecha de partida del caso 2 ya pasó.                                |
+|                          | 3. Si el caso 3 falla se muestra la excepción "El evento seleccionado no se encuentra disponible entre el rango de fechas especificado o no pertenece a alguna de las ciudades elegidas" |
+|                          | 4.se muestra la excepción "El itinerario no cuenta con al menos una ciudad" si el caso 4 falla                            |
+
+|Definición Caso de Uso    |                                                                                |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Agregar ciudad a itinerario                                                     |
+|Actor:                    | Usuario.                                                                       |
+|Resumen:                  | Un usuario desea agregar una ciudad para visitar dentro de su itinerario       |                     
+|Precondiciones:           | Usuario debe estar con sesión iniciada.                                        |
+|                          | Usuario debe tener itinerario creado                                           |
+|Curso básico de eventos:  | 1. El usuario busca la ciudad que desea visitar                                |
+|                          | 2. El usuario elige las fechas en las que va a visitar la ciudad               |
+|                          | 3. El usuario selecciona la ciudad para que haga parte de su itinerario        | 
+|Poscondición:             | La ciudad ha sido agregada al itinerario del usuario.                          |
+|Caminos de excepción:     | 1. Las fechas seleccionadas de visitar a la ciudad no coinciden con las del itinerario.|
+|                          | 2. La ciudad buscada no existe.                                                   |
+
+##Modulo Viajero
+
+![Viajero](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/ciudad.png)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
@@ -39,80 +103,3 @@
 |                          | El usuario cancela la operación.   
 |                          | Paso 4: el usuario ya está en uso. Debe escoger otro.
 |                          | Paso 5: las contraseñas no coinciden. Debe volver a escribirlas.|
-
-
-* Agregar ciudad a itinerario (Nicolás Galvis):
-
-![](https://api.genmymodel.com/projects/_BLKDcMLnEeWkXZVdRuuz2A/diagrams/_BLKqgcLnEeWkXZVdRuuz2A/jpeg)
-
-|Definición Caso de Uso    |                                                                                |
-|--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Agregar ciudad a itinerario                                                     |
-|Actor:                    | Usuario.                                                                       |
-|Resumen:                  | Un usuario desea agregar una ciudad para visitar dentro de su itinerario       |                     
-|Precondiciones:           | Usuario debe estar con sesión iniciada.                                        |
-|                          | Usuario debe tener itinerario creado                                           |
-|Curso básico de eventos:  | 1. El usuario busca la ciudad que desea visitar                                |
-|                          | 2. El usuario elige las fechas en las que va a visitar la ciudad               |
-|                          | 3. El usuario selecciona la ciudad para que haga parte de su itinerario        | 
-|Poscondición:             | La ciudad ha sido agregada al itinerario del usuario.                          |
-|Caminos de excepción:     | 1. Las fechas seleccionadas de visitar a la ciudad no coinciden con las del itinerario.|
-|                          | 2. La ciudad buscada no existe.                                                   |
-
-
-* Definir itinerario (Harold González) :
-
-![](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_definirItinerario.jpg)
-
-|Definicion Caso de Uso    |                                                                                |
-|--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Definir itinerario.                                                            |
-|Actor:                    | Viajero.                                                                       |
-|Resumen:                  | El usuario puede organizar varios itinerarios identificandolos con un nombre, debe definir el rango de fechas y la(s) ciudad(es) a la(s) que desea viajar y su(s) evento(s)                    | 
-|Precondición:             | El usuario debe estar registrado y logueado.                                    |
-|Curso básico de eventos:  | 1.El usuario le coloca un nombre al itinerario                                 |
-|                          | 2.El usuario define el rango de fechas en las que quiere viajar.               |
-|                          | 3.El usuario selecciona la(s) ciudade(s) a la(s) que desea viajar y su(s) evento(s) que esten disponibles entre el rango de fechas indicado                                                         |
-|                          | 4. El usuario guarda su itinerario cuando esté listo                           |
-|Poscondición:             |  uno o más itinerarios organizados completamente por el usuario                |
-|Caminos de excepción:     | 1.Se muestra la excepción "La fecha de partida es anterior a la actual" si la fecha de partida del caso 2 ya pasó.                               |
-|                          | 2. Se muestra la excepción "La fecha de regreso es anterior a la actual" si la fecha de partida del caso 2 ya pasó.                                |
-|                          | 3. Si el caso 3 falla se muestra la excepción "El evento seleccionado no se encuentra disponible entre el rango de fechas especificado o no pertenece a alguna de las ciudades elegidas" |
-|                          | 4.se muestra la excepción "El itinerario no cuenta con al menos una ciudad" si el caso 4 falla                            |
-
-
-* Agregar sitio de interés a itinerario (Camilo Mendoza)
-
-![Caso de uso](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_agregarSitioDeInteresAItinerario.png)
-
-|Definicion Caso de Uso    |                                                                                |
-|--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Agregar sitio de interés a itinerario.                                                            |
-|Actor:                    | Usuario.                                                                       |
-|Resumen:                  | El usuario puede agregar un sitio de interés a determinado itinerario.                    | 
-|Precondición:             | El usuario debe estar registrado y logueado.                                    |
-|Curso básico de eventos:  | 1. El usuario busca un sitio de interés.                                 |
-|                          | 2. El sistema verifica que el sitio de interes se encuentre en alguna de las ciudades del itinerario.                                                         |
-|                          | 3. El usuario agrega el sitio de interés a su itinerario.               |
-|                          | 4. El sistema verifica que el sitio de interés no se encuentre ya en el itinerario en la misma fecha.                                                         |
-|                          | 5. El usuario guarda los cambios realizados.                                                         |
-|Poscondición:             |  Un sitio de interés es agregado al itinerario.                |
-|Caminos de excepción:     | 1. En el paso 4 si el sitio de interés ya se encuentra en el itinerario en la misma fecha se muestra un mensaje al usuario y se cancela la operación.|
-|                          | 2. En el paso 2 si el usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario se muestra un mensaje al usuario y se cancela la operación.                              |
-
-* Agregar evento a itinerario (Maria Camila Remolina)
-
-![Diagrama](https://github.com/Uniandes-isis2603-201520/perapple/blob/master/wiki/imagenes/CasosDeUso/CasoDeUso_agregarEventoAItinerario.png)
-
-|Definición Caso de Uso    |                                                                                |
-|--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Agregar evento a itinerario.                                                   |
-|Actor:                    | Usuario.                                                                       |
-|Resumen:                  | El usuario puede agregar un evento a determinado itinerario.                   | 
-|Precondición:             | El usuario debe estar registrado y logueado.                                   |
-|Curso básico de eventos:  | 1. El usuario busca un evento en alguna de las ciudades seleccionadas en su itinerario. |
-|                          | 2. El usuario agrega el evento a su itinerario.                                |
-|                          | 3. El usuario guarda los cambios realizados.                                   |
-|Poscondición:             | Un evento es agregado al itinerario.                                           |
-|Caminos de excepción:     | 1. El evento ya se encuentra en el itinerario.|
-|                          | 2. Las fechas del evento no se encuentran en el rango de fechas en que se visita la ciudad. |
