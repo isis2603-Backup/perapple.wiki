@@ -1,5 +1,3 @@
-####Se dividen por módulos:
-
 ##Modulo Ciudad
 
 ![Ciudad](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/ciudad.png)
