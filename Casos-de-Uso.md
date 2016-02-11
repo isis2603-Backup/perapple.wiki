@@ -2,8 +2,6 @@
 
 ![Ciudad](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/ciudad.png)
 
-![PlantillaCiudad](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/ciudad_plantilla.jpg)
-
 |Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Calificar Evento o Sitio de Interés.                                           |
@@ -51,8 +49,6 @@
 
 ![Itinerario](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/itinerario.png)
 
-![PlantillaItinerario](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/itinerario_plantilla.jpg)
-
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Crear itinerario.                                                              |
@@ -86,8 +82,6 @@
 ##Modulo Viajero
 
 ![Viajero](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/viajero.png)
-
-![PlantillaViajero](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/viajero_plantilla.jpg)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
