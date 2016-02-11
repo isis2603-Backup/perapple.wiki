@@ -21,7 +21,7 @@
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Agregar sitio de interés a itinerario.                                                            |
+|Nombre caso de uso:       | Agregar sitio de interés.                                                            |
 |Actor:                    | Usuario.                                                                       |
 |Resumen:                  | El usuario puede agregar un sitio de interés a determinado itinerario.                    | 
 |Precondición:             | El usuario debe estar registrado y logueado.                                    |
@@ -36,7 +36,7 @@
 
 |Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Agregar evento a itinerario.                                                   |
+|Nombre caso de uso:       | Agregar evento.                                                   |
 |Actor:                    | Usuario.                                                                       |
 |Resumen:                  | El usuario puede agregar un evento a determinado itinerario.                   | 
 |Precondición:             | El usuario debe estar registrado y logueado.                                   |
@@ -49,7 +49,7 @@
 
 ##Modulo Itinerario
 
-![Itinerario](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/ciudad.png)
+![Itinerario](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/itinerario.png)
 
 ![PlantillaItinerario](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/itinerario_plantilla.jpg)
 
@@ -85,7 +85,7 @@
 
 ##Modulo Viajero
 
-![Viajero](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/ciudad.png)
+![Viajero](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/viajero.png)
 
 ![PlantillaViajero](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/viajero_plantilla.jpg)
 
