@@ -1,6 +1,6 @@
 ##Modulo Ciudad
 
-![Ciudad](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/ciudad.png)
+![Ciudad](https://api.genmymodel.com/projects/47aa12bf-3da3-4c7e-a3e1-0d0449c28d86/diagrams/_9Hq-4sLxEeWkXZVdRuuz2A/jpeg)
 
 |Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
