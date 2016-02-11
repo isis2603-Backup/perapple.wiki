@@ -2,7 +2,7 @@
 
 ##**Diagrama grupal**
 
-![![](https://api.genmymodel.com/projects/_XT1EsL8LEeWgw87SyqQgeA/diagrams/_XT9nkr8LEeWgw87SyqQgeA/jpeg)
+![](https://api.genmymodel.com/projects/e1bdb721-e8fd-42a2-ad49-a07044b73b9e/diagrams/_XT9nkr8LEeWgw87SyqQgeA/jpeg)
 
 ##**Diagramas individuales**
 
