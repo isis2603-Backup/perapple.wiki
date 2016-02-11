@@ -4,7 +4,7 @@
 
 ##Semana 3
 
-[Link a los issues] (https://github.com/Uniandes-isis2603-201520/perapple/issues?q=is%3Aissue+milestone%3Asemana3+is%3Aopen)
+[Link a los issues] (https://github.com/Uniandes-isis2603-201520/perapple/issues?q=is%3Aissue+milestone%3Asemana3)
 
 ##Semana 2
 
