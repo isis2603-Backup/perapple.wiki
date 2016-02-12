@@ -6,7 +6,7 @@
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
 | 1 | Ajustar página index.html para que siga el diseño escogido e implemente la posibilidad de registrarse en el sistema. | Esteban | | |
 | 2 | Ajustar página itinerario.html para que siga el diseño escogido en el well Ciudades e implemente el pop-up agregarCiudad. | Maria Camila | 5 h | |
-| 3 | Ajustar página itinerario.html para que siga el diseño escogido en el well Eventos/Sitios. | Daniel | | |
+| 3 | Ajustar página itinerario.html para que siga el diseño escogido en el well Eventos/Sitios. | Daniel | 2 h | |
 | 4 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarEvento/agregarSitio. | Nicolas | | |
 | 5 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarCalificacion y detalles a Evento y Sitio. | Camilo |  | | |
 | 6 | Crear pestaña de perfil que se despliega al seleccionar "Hola nombre" de la barra superior y muestra info básica del usuario. | Harold |  | | |
@@ -18,7 +18,7 @@
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
 | 1 | Revisar estilos y diseños de todas las páginas. | Harold |  | | |
 | 2 | Implementar servicios. Hacer que la información de un div se pase a otro...| Camilo |  | | |
-| 3 | Implementar servicios. Hacer que la información de un div se pase a otro...| Daniel |  | | |
+| 3 | Implementar servicios. Hacer que la información de un div se pase a otro...| Daniel |  >6 h | | |
 | 4 | Implementar servicios. Hacer que la información de un div se pase a otro...| Harold |  | | |
 | 5 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Esteban |  | | |
 | 6 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Maria Camila |  | | |
