@@ -1,5 +1,7 @@
 ##Semana 4
 
+###Parte 1: Jueves 11 (11:20 a.m.) - Domingo 14 (12:00 m.)
+
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
 | 1 | Ajustar página index.html para que siga el diseño escogido e implemente la posibilidad de registrarse en el sistema. | Esteban | | |
@@ -7,6 +9,13 @@
 | 3 | Ajustar página itinerario.html para que siga el diseño escogido en el well Eventos/Sitios. | Daniel | | |
 | 4 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarEvento/agregarSitio. | Nicolas | | |
 | 5 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarCalificacion y detalles a Evento y Sitio. | Camilo |  | | |
+| 6 | Crear pestaña de perfil que se despliega al seleccionar "Hola nombre" de la barra superior y muestra info básica del usuario. | Harold |  | | |
+
+###Parte 2: Domingo 14 (12:00 m.) - Miércoles 17 (8:00 p.m.)
+
+| # | Tarea | Designado | Tiempo Esperado | Tiempo Real
+:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
+| 1 | Revisar estilos y diseños de todas las páginas. | Harold |  | | |
 
 ##Semana 3
 
