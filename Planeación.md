@@ -1,6 +1,6 @@
 ##Semana 4
 
-# | Tarea | Designado | Tiempo Esperado | Tiempo Real
+| Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
 |1|Ajustar página index.html para que siga el diseño escogido e implemente la posibilidad de registrarse en el sistema.|Esteban|T.E.| |
 
