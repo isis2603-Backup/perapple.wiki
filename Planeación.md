@@ -9,7 +9,7 @@
 | 3 | Ajustar página itinerario.html para que siga el diseño escogido en el well Eventos/Sitios. | Daniel | 2 h | |
 | 4 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarEvento/agregarSitio. | Nicolas | | |
 | 5 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarCalificacion y detalles a Evento y Sitio. | Camilo |  | | |
-| 6 | Crear pestaña de perfil que se despliega al seleccionar "Hola nombre" de la barra superior y muestra info básica del usuario. | Harold |  | | |
+| 6 | Crear pestaña de perfil que se despliega al seleccionar "Hola nombre" de la barra superior y muestra info básica del usuario. | Harold | 3 h | | |
 | 7 | Realizar mitigación de 4 casos vistos en clase. Ponerlas en la presentación de PPT. | Maria Camila |  | | |
 
 ###Parte 2: Domingo 14 (12:00 m.) - Miércoles 17 (8:00 p.m.)
@@ -19,7 +19,7 @@
 | 1 | Revisar estilos y diseños de todas las páginas. | Harold |  | | |
 | 2 | Implementar servicios. Hacer que la información de un div se pase a otro...| Camilo |  | | |
 | 3 | Implementar servicios. Hacer que la información de un div se pase a otro...| Daniel |  >6 h | | |
-| 4 | Implementar servicios. Hacer que la información de un div se pase a otro...| Harold |  | | |
+| 4 | Implementar servicios. Hacer que la información de un div se pase a otro...| Harold | 6 h | | |
 | 5 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Esteban |  | | |
 | 6 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Maria Camila |  | | |
 | 7 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Nicolas |  | | |
