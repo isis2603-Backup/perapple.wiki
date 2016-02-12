@@ -6,7 +6,7 @@
 | 2 | Ajustar página itinerario.html para que siga el diseño escogido en el well Ciudades e implemente el pop-up agregarCiudad. | Maria Camila | 5 h | |
 | 3 | Ajustar página itinerario.html para que siga el diseño escogido en el well Eventos/Sitios. | Daniel | | |
 | 4 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarEvento/agregarSitio. | Nicolas | | |
-| 5 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarCalificacion y detalles a Evento y Sitio. | Nicolas | Camilo | | |
+| 5 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarCalificacion y detalles a Evento y Sitio. | Camilo |  | | |
 
 ##Semana 3
 
