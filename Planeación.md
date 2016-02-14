@@ -16,8 +16,8 @@
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
 | 1 | Revisar estilos y diseños de todas las páginas. | Harold |  | | |
-| 2 | Implementar servicios. Hacer que la información de un div se pase a otro...| Camilo | > 6 h | | |
-| 3 | Implementar servicios. Hacer que la información de un div se pase a otro...| Daniel |  >6 h | | |
+| 2 | Implementar servicios. Hacer que la información de un div se pase a otro -> Nombre usuario a home y nombre itinerario a itinerario | Camilo | > 6 h | | |
+| 3 | Implementar servicios. Hacer que la información de un div se pase a otro -> estructuración de dependencias | Daniel |  >6 h | | |
 | 4 | Implementar servicios. Hacer que la información de un div se pase a otro -> Pop-ups| Harold | 6 h | | |
 | 5 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Esteban |  | | |
 | 6 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Maria Camila |  | | |
