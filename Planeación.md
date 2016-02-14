@@ -10,7 +10,6 @@
 | 4 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarEvento/agregarSitio. | Nicolas | 4 h| |
 | 5 | Ajustar página itinerario.html y app.js para que implemente los pop-ups agregarCalificacion y detalles a Evento y Sitio. | Camilo | 4 h | | |
 | 6 | Crear pestaña de perfil que se despliega al seleccionar "Hola nombre" de la barra superior y muestra info básica del usuario. | Harold | 3 h | | |
-| 7 | Realizar mitigación de 4 casos vistos en clase. Ponerlas en la presentación de PPT. | Maria Camila |  | | |
 
 ###Parte 2: Domingo 14 (12:00 m.) - Miércoles 17 (8:00 p.m.)
 
@@ -23,6 +22,7 @@
 | 5 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Esteban |  | | |
 | 6 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Maria Camila |  | | |
 | 7 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Nicolas |  | | |
+| 8 | Realizar mitigación de 4 casos vistos en clase. Ponerlas en la presentación de PPT. | Maria Camila | 2 h | | |
 
 ##Semana 3
 
