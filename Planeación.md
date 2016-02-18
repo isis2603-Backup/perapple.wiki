@@ -2,14 +2,12 @@
 
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
-| 1 | Revisar estilos y diseños de todas las páginas. | Harold |  | | |
+| 1 | Realizar el documento del Post-Mortem. | Camilo|  | | |
 | 2 | Implementar ctrl de modulo itinerario | Camilo | > 6 h | | |
 | 3 | Implementar srv y mod de modulo itinerario. (Mitigado) | Daniel |  >6 h | | |
 | 4 | Implementar mock y mod de modulo ciudad.  | Harold | 6 h | | |
 | 5 | Implementar modulo viajero. | Esteban |  | | |
 | 6 | Implementar mock de modulo itinerario. | Maria Camila |  | | |
-| 7 | Realizar la presentación del Post-Mortem del PPT. | Nicolas |  | | |
-| 8 | Realizar mitigación de 4 casos vistos en clase. | Nicolas | 2 h | | |
 
 ##Semana 4
 
