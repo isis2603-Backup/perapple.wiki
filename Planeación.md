@@ -16,13 +16,13 @@
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
 | 1 | Revisar estilos y diseños de todas las páginas. | Harold |  | | |
-| 2 | Implementar servicios. Hacer que la información de un div se pase a otro -> Nombre usuario a home y nombre itinerario a itinerario | Camilo | > 6 h | | |
-| 3 | Implementar servicios. Hacer que la información de un div se pase a otro -> Estructuración de dependencias | Daniel |  >6 h | | |
-| 4 | Implementar servicios. Hacer que la información de un div se pase a otro -> Pop-ups| Harold | 6 h | | |
-| 5 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Esteban |  | | |
-| 6 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Maria Camila |  | | |
-| 7 | Implementar arreglos en lista itinerarios, ciudades, eventos, sitios, ...| Nicolas |  | | |
-| 8 | Realizar mitigación de 4 casos vistos en clase. Ponerlas en la presentación de PPT. | Maria Camila | 2 h | | |
+| 2 | Implementar ctrl de modulo itinerario | Camilo | > 6 h | | |
+| 3 | Implementar srv y mod de modulo itinerario.  | Daniel |  >6 h | | |
+| 4 | Implementar mock y mod de modulo ciudad.  | Harold | 6 h | | |
+| 5 | Implementar modulo viajero. | Esteban |  | | |
+| 6 | Implementar mock de modulo itinerario. | Maria Camila |  | | |
+| 7 | Realizar la presentación del Post-Mortem del PPT. | Nicolas |  | | |
+| 8 | Realizar mitigación de 4 casos vistos en clase. | Nicolas | 2 h | | |
 
 ##Semana 3
 
