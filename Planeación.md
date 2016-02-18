@@ -26,13 +26,12 @@
 
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
-| 1 | Realizar el documento del Post-Mortem. | Camilo|  | - |
+| 1 | Realizar la presentación del Post-Mortem del PPT | Nicolas |  |  |
 | 2 | Implementar ctrl de modulo itinerario | Camilo |  | - |
-| 3 | Implementar srv y mod de modulo itinerario. (Mitigado) | Daniel |  | - |
+| 3 | Implementar srv y mod de modulo itinerario. | Daniel |  | - |
 | 4 | Implementar mock y mod de modulo ciudad.  | Harold |  | - |
 | 5 | Implementar modulo viajero. | Esteban |  | - |
 | 6 | Implementar mock de modulo itinerario. | Maria Camila | 3 h | - |
-
 
 ##Semana 3
 
