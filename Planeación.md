@@ -3,7 +3,7 @@
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
 | 1 | Implementar ctrl de modulo itinerario (Mitigado) | Camilo |  |  | 
-| 2 | Implementar srv y mod de modulo itinerario  (Mitigado)  | Daniel |  |  |
+| 2 | Implementar srv y mod de modulo itinerario  (Mitigado)  | Daniel | 3 h |  |
 | 3 | Implementar mock y mod de modulo ciudad (Mitigado)  | Harold |  |  |
 | 4 | Implementar modulo viajero  (Mitigado) | Esteban |  |  |
 | 5 | Implementar mock de modulo itinerario  (Mitigado) | Maria Camila |  |  |
@@ -28,7 +28,7 @@
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
 | 1 | Realizar la presentación del Post-Mortem del PPT | Nicolas |  |  |
 | 2 | Implementar ctrl de modulo itinerario | Camilo |  | - |
-| 3 | Implementar srv y mod de modulo itinerario. | Daniel |  | - |
+| 3 | Implementar srv y mod de modulo itinerario. | Daniel | 3 h | - |
 | 4 | Implementar mock y mod de modulo ciudad.  | Harold |  | - |
 | 5 | Implementar modulo viajero. | Esteban |  | - |
 | 6 | Implementar mock de modulo itinerario. | Maria Camila | 3 h | - |
