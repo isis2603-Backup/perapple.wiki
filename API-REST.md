@@ -1,4 +1,3 @@
-Parte del código markdown del ejemplo es el siguiente
 # Tabla de contenidos
 -  [Introducción](#introducción)
 -  [API](#api-de-la-aplicación-bookstore)
