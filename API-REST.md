@@ -54,4 +54,14 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 **PUT**|/viajeros/*:viajerosid*|Actualiza una instancia de la entidad Viajero (UPDATE)|**@PathParam booksid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada
 **DELETE**|/viajeros/*:viajerosid*|Borra instancia de Viajero en el servidor (DELETE)|**@PathParam booksid**: Identificador del registro||
 
+**@PathParam authorsid**: Identificador de instancia de Author||Lista de registros de authors(Author)
+**POST**|books/*:booksid*/authors/*:authorsid*|Asocia una instancia de Author a una de Book|**@PathParam booksid**: Identificador de instancia de Book
+
+**@PathParam authorsid**: Identificador de instancia de Author|Registro de authors(Author) para asociar a Book|Instancia de authors(Author) asociada a instancia de Book
+**PUT**|books/*:booksid*/authors|Actualización de instancias de authors (Author) asociadas a Book|**@PathParam booksid**: Identificador de instancia de Book|Colección de instancias de authors(Author) a actualizar|Colección de instancias de authors(Author) actualizados
+**DELETE**|books/*:booksid*/authors/*:authorsid*|Remueve asociación de instancias de authors (Author) a Book|**@PathParam booksid**: Identificador de instancia de Book
+
+**@PathParam authorsid**: Identificador de instancia de Author|Colección de atributo `id` de authors(Author) a eliminar|
+
+
 [Volver arriba](#tabla-de-contenidos)
