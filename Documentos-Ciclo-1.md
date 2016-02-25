@@ -1,19 +1,10 @@
-##Iteración 1
+##Presentaciones
 
 * Presentación Avance [Ver PDF](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/presentaciones/Iteracion1_Avance.pdf)
 
 * Presentación Post-Mortem [Ver PDF](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/presentaciones/Iteracion1_PostMortem.pdf)
 
+##Post-Mortem
 
-##Iteración 2
+* Post-Mortem [Ver PDF](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/archivos/Post-mortemCiclo1.pdf)
 
-* Presentación Avance 
-
-* Presentación Post-Mortem 
-
-
-##Iteración 3
-
-* Presentación Avance 
-
-* Presentación Post-Mortem 
