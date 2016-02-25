@@ -14,13 +14,12 @@
 
 **Ciclo 1:**
 
-* [Navegación Página](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Navegaci%C3%B3n)
+* [Documentos Ciclo 1](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Documentos-Ciclo-1)
 * [Diagramas UML](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Diagramas-UML)
 * [Módulos y Casos de Uso](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Modulos-y-Casos-de-Uso)
-* [Documentos Ciclo 1](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Documentos-Ciclo-1)
-
+* [Navegación Página](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Navegaci%C3%B3n)
 
 **Ciclo 2:**
 
-* [API REST](https://github.com/Uniandes-isis2603-201520/perapple/wiki/API-REST)
 * [Documentos Ciclo 2](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Documentos-Ciclo-2)
+* [API REST](https://github.com/Uniandes-isis2603-201520/perapple/wiki/API-REST)
