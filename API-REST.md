@@ -48,6 +48,7 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 **GET** | /viajeros | Lista los registros de Viajero (READ)| **@QueryParam page**: página a consultar
 **@QueryParam maxRecords**: cantidad de registros a consultar 
 *Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*|
+|Colección de registros de Viajero y el total de registros en la base de datos en el header X-Total-Count
 **GET**|/viajeros/*:viajeroid*|Obtener los atributos de una instancia de V iajero(READ)|**@PathParam viajerosid**: Identificador del registro||Atributos de la instancia de Viajero
 **POST**|/viajeros|Crear una nueva instancia de la entidad Viajero (CREATE)||Atributos de la instancia de Viajero a crear|Instancia de Viajero creada, incluyendo su nuevo ID
 **PUT**|/viajeros/*:viajerosid*|Actualiza una instancia de la entidad Viajero (UPDATE)|**@PathParam booksid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada
