@@ -1,9 +1,3 @@
-##Matriz de Requerimientos
-[Link a la matriz](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/archivos/traza-requerimientos_v1.xlsx)
-
-##Documento post-mortem
-[Link al documento post-mortem](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/archivos/Post-mortemCiclo1.pdf)
-
 ##Modulo Ciudad
 
 ![Ciudad](https://api.genmymodel.com/projects/47aa12bf-3da3-4c7e-a3e1-0d0449c28d86/diagrams/_9Hq-4sLxEeWkXZVdRuuz2A/jpeg)
