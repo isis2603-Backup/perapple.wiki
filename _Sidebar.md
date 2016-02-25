@@ -14,3 +14,4 @@
 * [Módulos y Casos de Uso](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Modulos-y-Casos-de-Uso)
 * [Navegación Página](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Navegaci%C3%B3n)
 * [Presentaciones](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Presentaciones)
+* [Reportes Post-Mortem](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Reportes-Post-Mortem)
