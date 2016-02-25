@@ -45,23 +45,14 @@ La respuesta del servidor al solicitar una colección presenta el siguiente form
 #### Servicios
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 :--:|:--:|:--:|:--:|:--:|:--:
-**GET** | /viajeros | Lista los registros de Viajero (READ)| **@QueryParam page**: página a consultar
-**@QueryParam maxRecords**: cantidad de registros a consultar 
-*Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*|
-|Colección de registros de Viajero y el total de registros en la base de datos en el header X-Total-Count
-**GET**|/viajeros/*:viajeroid*|Obtener los atributos de una instancia de V iajero(READ)|**@PathParam viajerosid**: Identificador del registro||Atributos de la instancia de Viajero
+**GET** | /viajeros | Lista los registros de Viajero (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar*Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*||
+**GET**|/viajeros/*:viajeroid*|Obtener los atributos de una instancia de Viajero(READ)|**@PathParam viajerosid**: Identificador del registro||Atributos de la instancia de Viajero
 **POST**|/viajeros|Crear una nueva instancia de la entidad Viajero (CREATE)||Atributos de la instancia de Viajero a crear|Instancia de Viajero creada, incluyendo su nuevo ID
 **PUT**|/viajeros/*:viajerosid*|Actualiza una instancia de la entidad Viajero (UPDATE)|**@PathParam booksid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada
-**DELETE**|/viajeros/*:viajerosid*|Borra instancia de Viajero en el servidor (DELETE)|**@PathParam booksid**: Identificador del registro||
-
-**@PathParam authorsid**: Identificador de instancia de Author||Lista de registros de authors(Author)
-**POST**|books/*:booksid*/authors/*:authorsid*|Asocia una instancia de Author a una de Book|**@PathParam booksid**: Identificador de instancia de Book
-
-**@PathParam authorsid**: Identificador de instancia de Author|Registro de authors(Author) para asociar a Book|Instancia de authors(Author) asociada a instancia de Book
+**DELETE**|/viajeros/*:viajerosid*|Borra instancia de Viajero en el servidor (DELETE)|**@PathParam booksid**: Identificador del registro||**@PathParam authorsid**: Identificador de instancia de Author||Lista de registros de authors(Author)
+**POST**|books/*:booksid*/authors/*:authorsid*|Asocia una instancia de Author a una de Book|**@PathParam booksid**: Identificador de instancia de Book **@PathParam authorsid**: Identificador de instancia de Author|Registro de authors(Author) para asociar a Book|Instancia de authors(Author) asociada a instancia de Book
 **PUT**|books/*:booksid*/authors|Actualización de instancias de authors (Author) asociadas a Book|**@PathParam booksid**: Identificador de instancia de Book|Colección de instancias de authors(Author) a actualizar|Colección de instancias de authors(Author) actualizados
-**DELETE**|books/*:booksid*/authors/*:authorsid*|Remueve asociación de instancias de authors (Author) a Book|**@PathParam booksid**: Identificador de instancia de Book
-
-**@PathParam authorsid**: Identificador de instancia de Author|Colección de atributo `id` de authors(Author) a eliminar|
+**DELETE**|books/*:booksid*/authors/*:authorsid*|Remueve asociación de instancias de authors (Author) a Book|**@PathParam booksid**: Identificador de instancia de Book **@PathParam authorsid**: Identificador de instancia de Author|Colección de atributo `id` de authors(Author) a eliminar|
 
 
 [Volver arriba](#tabla-de-contenidos)
