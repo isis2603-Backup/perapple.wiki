@@ -59,6 +59,7 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
     descripcion: '' /*Tipo String*/,
     sitios_de_interes: [] /*Colección de registros de SitioDeInteres*/
     eventos: [] /*Colección de registros de Evento*/
+    hoteles: [] /*Colección de registros de Hotel*/
 }
 ```
 #### Servicios
