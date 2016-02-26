@@ -55,8 +55,6 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 {
     id: '' /*Tipo Long*/, 
     nombre: '' /*Tipo String*/,
-    fecha_inicio: '' /*Tipo String*/,
-    fecha_fin: '' /*Tipo String*/,
     foto: '' /*Tipo String*/,
     sitios_de_interes: [] /*Colección de registros de SitioDeInteres*/
 }
