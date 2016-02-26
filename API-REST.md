@@ -36,7 +36,7 @@ La respuesta del servidor al solicitar una colección presenta el siguiente form
     nombre: '' /*Tipo String*/,
     correo: '' /*Tipo String*/,
     contrasena: '' /*Tipo String*/,
-    foto: '' /*Tipo String*/,
+    foto: '' /*Tipo String*/
 }
 ```
 #### Servicios
@@ -48,4 +48,26 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |**PUT**|/viajeros/*:viajerosid*|Actualiza una instancia de la entidad Viajero (UPDATE)|**@PathParam booksid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
 |**DELETE**|/viajeros/*:viajerosid*|Borra instancia de Viajero en el servidor (DELETE)|**@PathParam booksid**: Identificador del registro|**@PathParam authorsid**: Identificador de instancia de Author|Lista de registros de authors(Author)|
 
+
+## API de la aplicación MisVacaciones
+### Entidad Ciudad
+#### Estructura de objeto Viajero
+```javascript
+{
+    id: '' /*Tipo Long*/, 
+    nombre: '' /*Tipo String*/,
+    fecha_inicio: '' /*Tipo String*/,
+    fecha_fin: '' /*Tipo String*/,
+    foto: '' /*Tipo String*/,
+    sitios_de_interes: [] /*Colección de registros de SitioDeInteres*/
+}
+```
+#### Servicios
+Método|URI|Acción|Parámetros|Cuerpo|Retorno
+|:--:|:--:|:--:|:--:|:--:|:--:|
+|**GET** | /ciudades | Lista los registros de Ciudad (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar*Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*| | |
+|**GET** | /ciudades/*:ciudadid* | Obtener los atributos de una instancia de Ciudad(READ) | **@PathParam ciudadesid**: Identificador del registro| |Atributos de la instancia de Ciudad|
+|**POST**|/ciudades|Crear una nueva instancia de la entidad Ciudad (CREATE)||Atributos de la instancia de Ciudad a crear|Instancia de Ciudad creada, incluyendo su nuevo ID|
+|**PUT**|/ciudades/*:ciudadesid*|Actualiza una instancia de la entidad Ciudad (UPDATE)|**@PathParam ciudadesid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**|/ciudades/*:ciudadesid*|Borra instancia de Ciudad en el servidor (DELETE)|**@PathParam ciudadesid**: Identificador del registro|**@PathParam ciudadesid**: Identificador de instancia de Author|Lista de registros de ciudades(Ciudad)|
 [Volver arriba](#tabla-de-contenidos)
