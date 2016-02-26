@@ -49,9 +49,8 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |**DELETE**|/viajeros/*:viajerosid*|Borra instancia de Viajero en el servidor (DELETE)|**@PathParam booksid**: Identificador del registro|**@PathParam authorsid**: Identificador de instancia de Author|Lista de registros de authors(Author)|
 
 
-## API de la aplicación MisVacaciones
 ### Entidad Ciudad
-#### Estructura de objeto Viajero
+#### Estructura de objeto Ciudad
 ```javascript
 {
     id: '' /*Tipo Long*/, 
