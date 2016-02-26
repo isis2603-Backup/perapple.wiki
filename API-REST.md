@@ -56,7 +56,9 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
     id: '' /*Tipo Long*/, 
     nombre: '' /*Tipo String*/,
     foto: '' /*Tipo String*/,
+    descripcion: '' /*Tipo String*/,
     sitios_de_interes: [] /*Colección de registros de SitioDeInteres*/
+    eventos: [] /*Colección de registros de Evento*/
 }
 ```
 #### Servicios
