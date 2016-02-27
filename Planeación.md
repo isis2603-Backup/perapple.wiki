@@ -2,7 +2,7 @@
 
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
-| 1 | Implementar ctrl de modulo itinerario (Mitigado) | Camilo |  |  | 
+| 1 | Implementar ctrl de modulo itinerario (Mitigado R1*) | Camilo |  |  | 
 | 2 | Implementar srv y mod de modulo itinerario  (Mitigado)  | Daniel | 3 h |  |
 | 3 | Implementar mock y mod de modulo ciudad (Mitigado)  | Harold |  |  |
 | 4 | Implementar modulo viajero  (Mitigado) | Esteban |  |  |
