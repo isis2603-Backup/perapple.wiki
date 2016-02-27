@@ -75,6 +75,26 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |**DELETE**|/ciudades/*:ciudadesid*|Borra instancia de Ciudad en el servidor (DELETE)|**@PathParam ciudadesid**: Identificador del registro|**@PathParam ciudadesid**: Identificador de instancia de Ciudad |Lista de registros de ciudades(Ciudad)|
 
 
+### Entidad Sitio de interés
+#### Estructura de objeto Sitio de interés
+```javascript
+{
+    id: '' /*Tipo Long*/, 
+    nombre: '' /*Tipo String*/,
+    detalles: '' /*Tipo String*/,
+    imagen: '' /*Tipo String*/
+}
+```
+#### Servicios
+Método|URI|Acción|Parámetros|Cuerpo|Retorno
+|:--:|:--:|:--:|:--:|:--:|:--:|
+|**GET** | /ciudades/*:ciudadid*/sitios | Lista los registros de Sitio de interés (READ)| **@QueryParam page**: página a consultar **@PathParam ciudadid**: Identificador de la ciudad de la que se quieren ver los sitios de interés| | |
+|**GET** | /ciudades/*:ciudadid*/sitios/*:sitiosid* | Obtener los atributos de una instancia de Sitio de interés (READ) | **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere ver el sitio de interés **@PathParam sitiosid**: Identificador del registro| |Atributos de la instancia de Sitio de interés |
+|**POST**| /ciudades/*:ciudadid*/sitios/ |Crear una nueva instancia de la entidad Sitio de interés (CREATE) | **@PathParam ciudadid**: Identificador de la ciudad en la que se quiere crear el sitio de interés |Atributos de la instancia de Sitio de interés a crear | Instancia de Sitio de interés creada, incluyendo su nuevo ID|
+|**PUT**| /ciudades/*:ciudadid*/sitios/*:sitiosid* |Actualiza una instancia de la entidad Sitio de interés (UPDATE)| **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere actualizar el sitio de interés **@PathParam sitiosid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**| /ciudades/*:ciudadid*/sitios/*:sitiosid* |Borra instancia de Sitio de interés en el servidor (DELETE)|**@PathParam sitiosid**: Identificador de instancia de Sitio de interés **@PathParam  sitioid**: Identificador de la ciudad de la que se quiere eliminar el sitio de interés ||Lista de registros de Sitios de interés (Sitio de Interés)|
+
+
 ### Entidad Hotel
 #### Estructura de objeto Hotel
 ```javascript
