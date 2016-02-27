@@ -3,7 +3,9 @@
 -  [API](#api-de-la-aplicación-misvacaciones)
   - [Entidad Viajero](#entidad-viajero)
   - [Entidad Itinerario](#entidad-itinerario)
-  - [Entidad Ciudad](#entidad-Ciudad)
+  - [Entidad Ciudad](#entidad-ciudad)
+  - [Entidad Sitio de Interes](#entidad-sitiodeinteres)
+  - [Entidad Evento](#entidad-evento)
 
 # API Rest
 ## Introducción
