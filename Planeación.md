@@ -3,11 +3,11 @@
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
 | 1 | Implementar ctrl de modulo itinerario (Mitigado R1*) | Camilo |  |  | 
-| 2 | Implementar srv y mod de modulo itinerario  (Mitigado)  | Daniel | 3 h |  |
-| 3 | Implementar mock y mod de modulo ciudad (Mitigado)  | Harold |  |  |
-| 4 | Implementar modulo viajero  (Mitigado) | Esteban |  |  |
-| 5 | Implementar mock de modulo itinerario  (Mitigado) | Maria Camila |  |  |
-| 6 | Realizar documento del Post-Mortem para el martes (con ayuda de todos). | Camilo |  |  |
+| 2 | Implementar srv y mod de modulo itinerario  (Mitigado R1*)  | Daniel | 3 h |  |
+| 3 | Implementar mock y mod de modulo ciudad (Mitigado R1*)  | Harold |  |  |
+| 4 | Implementar modulo viajero  (Mitigado R1*) | Esteban |  |  |
+| 5 | Implementar mock de modulo itinerario  (Mitigado R1*) | Maria Camila |  |  |
+| 6 | Realizar documento del Post-Mortem para el martes (con ayuda de todos). | Camilo | 3h | 4h |
 
 ##Semana 4
 
@@ -26,11 +26,11 @@
 
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
-| 1 | Realizar la presentación del Post-Mortem del PPT | Nicolas |  |  |
-| 2 | Implementar ctrl de modulo itinerario | Camilo |  | - |
+| 1 | Realizar la presentación del Post-Mortem del PPT | Nicolas | 2 h | 2.5 h |
+| 2 | Implementar ctrl de modulo itinerario | Camilo | 3 h | - |
 | 3 | Implementar srv y mod de modulo itinerario. | Daniel | 3 h | - |
-| 4 | Implementar mock y mod de modulo ciudad.  | Harold |  | - |
-| 5 | Implementar modulo viajero. | Esteban |  | - |
+| 4 | Implementar mock y mod de modulo ciudad.  | Harold | 4 h | - |
+| 5 | Implementar modulo viajero. | Esteban | 4h | - |
 | 6 | Implementar mock de modulo itinerario. | Maria Camila | 3 h | - |
 
 ##Semana 3
