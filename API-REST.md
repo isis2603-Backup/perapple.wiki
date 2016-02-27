@@ -4,7 +4,7 @@
   - [Entidad Viajero](#entidad-viajero)
   - [Entidad Itinerario](#entidad-itinerario)
   - [Entidad Ciudad](#entidad-ciudad)
-  - [Entidad Sitio de Interés](#entidad-sitio de interés)
+  - [Entidad Sitio de Interés](#entidad-sitio)
   - [Entidad Evento](#entidad-evento)
   - [Entidad Hotel](#entidad-hotel)
 
