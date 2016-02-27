@@ -1,6 +1,6 @@
-##Modulo Ciudad
+![Diagrama](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/todos.png)
 
-![Ciudad](https://api.genmymodel.com/projects/47aa12bf-3da3-4c7e-a3e1-0d0449c28d86/diagrams/_9Hq-4sLxEeWkXZVdRuuz2A/jpeg)
+##Modulo Ciudad
 
 |Definición Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
@@ -47,8 +47,6 @@
 
 ##Modulo Itinerario
 
-![Itinerario](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/itinerario.png)
-
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Crear itinerario.                                                              |
@@ -80,8 +78,6 @@
 |                          | 2. La ciudad buscada no existe.                                                   |
 
 ##Modulo Viajero
-
-![Viajero](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/viajero.png)
 
 |Definicion Caso de Uso    |                                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
