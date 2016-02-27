@@ -6,6 +6,7 @@
   - [Entidad Ciudad](#entidad-ciudad)
   - [Entidad Sitio de Interes](#entidad-sitiodeinteres)
   - [Entidad Evento](#entidad-evento)
+  - [Entidad Hotel](#entidad-hotel)
 
 # API Rest
 ## Introducción
