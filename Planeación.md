@@ -1,13 +1,19 @@
-##Semana 5
+##Semanas 6
+
+[Link a tasks list en teamwork](https://perapple.teamwork.com/tasklists/660303)
+
+##Semana 5 
 
 | # | Tarea | Designado | Tiempo Esperado | Tiempo Real
 :-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|:-------------------------:|
-| 1 | Implementar ctrl de modulo itinerario (Mitigado R1*) | Camilo |  |  | 
-| 2 | Implementar srv y mod de modulo itinerario  (Mitigado R1*)  | Daniel | 3 h |  |
-| 3 | Implementar mock y mod de modulo ciudad (Mitigado R1*)  | Harold |  |  |
-| 4 | Implementar modulo viajero  (Mitigado R1*) | Esteban |  |  |
-| 5 | Implementar mock de modulo itinerario  (Mitigado R1*) | Maria Camila |  |  |
+| 1 | Implementar ctrl de modulo itinerario (Mitigado R1*) | Camilo | 5 h  | 4 h | 
+| 2 | Implementar srv y mod de modulo itinerario  (Mitigado R1*)  | Daniel | 3 h | 6 h |
+| 3 | Implementar mock y mod de modulo ciudad (Mitigado R1*)  | Harold | 4 h | 4 h |
+| 4 | Implementar modulo viajero (Mitigado R1*) | Esteban | 5 h | 5 h |
+| 5 | Implementar mock de modulo itinerario  (Mitigado R1*) | Maria Camila | 3 h | 2 h |
 | 6 | Realizar documento del Post-Mortem para el martes (con ayuda de todos). | Camilo | 3h | 4h |
+
+* Mitigado R1: Corresponde al riesgo de: Tiempo insuficiente para realizar la tarea.
 
 ##Semana 4
 
