@@ -86,7 +86,7 @@
 |Nombre caso de uso:       | Crear Usuario Nuevo                                           |
 |Actor:                    | Usuario No registrado.                                                            |
 |Resumen:                  | Un usuario que quiera usar el servicio creará una cuenta personal para ese fin                                           |
-|Precondición:             | Usuario puede estar con sesión iniciada.                                        |
+|Precondición:             | Usuario no puede estar con sesión iniciada.                                        |
 |Curso básico de eventos:  | 1. El usuario selecciona la opción de crear cuenta.             |
 |                          | 2. El usuario introduce un correo.                                                    |
 |                          | 3. El sistema que este correo no esté en uso.              |
