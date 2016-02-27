@@ -68,8 +68,32 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |**GET** | /ciudades | Lista los registros de Ciudad (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar*Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*| | |
-|**GET** | /ciudades/*:ciudadid* | Obtener los atributos de una instancia de Ciudad(READ) | **@PathParam ciudadesid**: Identificador del registro| |Atributos de la instancia de Ciudad|
+|**GET** | /ciudades/*:ciudadesid* | Obtener los atributos de una instancia de Ciudad(READ) | **@PathParam ciudadesid**: Identificador del registro| |Atributos de la instancia de Ciudad|
 |**POST**|/ciudades|Crear una nueva instancia de la entidad Ciudad (CREATE)||Atributos de la instancia de Ciudad a crear|Instancia de Ciudad creada, incluyendo su nuevo ID|
 |**PUT**|/ciudades/*:ciudadesid*|Actualiza una instancia de la entidad Ciudad (UPDATE)|**@PathParam ciudadesid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
-|**DELETE**|/ciudades/*:ciudadesid*|Borra instancia de Ciudad en el servidor (DELETE)|**@PathParam ciudadesid**: Identificador del registro|**@PathParam ciudadesid**: Identificador de instancia de Author|Lista de registros de ciudades(Ciudad)|
+|**DELETE**|/ciudades/*:ciudadesid*|Borra instancia de Ciudad en el servidor (DELETE)|**@PathParam ciudadesid**: Identificador del registro|**@PathParam ciudadesid**: Identificador de instancia de Ciudad |Lista de registros de ciudades(Ciudad)|
+
+
+### Entidad Hotel
+#### Estructura de objeto Hotel
+```javascript
+{
+    id: '' /*Tipo Long*/, 
+    nombre: '' /*Tipo String*/, 
+    direccion: '' /*Tipo String*/,
+    descripcion: '' /*Tipo String*/,
+    numero_de_estrellas: '' /*Tipo Int*/
+}
+```
+#### Servicios
+Método|URI|Acción|Parámetros|Cuerpo|Retorno
+|:--:|:--:|:--:|:--:|:--:|:--:|
+|**GET** | /ciudades/*:ciudadid*/hoteles | Lista los registros de Hotel (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar*Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*| | |
+|**GET** | /ciudades/*:ciudadid*/hoteles/*:hotelesid* | Obtener los atributos de una instancia de Hotel (READ) | **@PathParam hotelesid**: Identificador del registro| |Atributos de la instancia de Hotel |
+|**POST**| /ciudades/*:ciudadid*/hoteles/ |Crear una nueva instancia de la entidad Hotel (CREATE)||Atributos de la instancia de Hotel a crear | Instancia de Hotel creada, incluyendo su nuevo ID|
+|**PUT**| /ciudades/*:ciudadid*/hoteles/*:hotelesid* |Actualiza una instancia de la entidad Hotel (UPDATE)|**@PathParam hotelesid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**| /ciudades/*:ciudadid*/hoteles/*:hotelesid* |Borra instancia de Hotel en el servidor (DELETE)|**@PathParam hotelesid**: Identificador del registro|**@PathParam hotelesid**: Identificador de instancia de Hotel |Lista de registros de hoteles (Hotel)|
+
+
+
 [Volver arriba](#tabla-de-contenidos)
