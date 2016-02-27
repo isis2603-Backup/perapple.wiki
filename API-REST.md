@@ -45,7 +45,7 @@ La respuesta del servidor al solicitar una colección presenta el siguiente form
 #### Servicios
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
-|**GET** | /viajeros | Lista los registros de Viajero (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar*Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*| | |
+|**GET** | /viajeros | Lista los registros de Viajero (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar| | |
 |**GET** | /viajeros/*:viajeroid* | Obtener los atributos de una instancia de Viajero(READ) | **@PathParam viajerosid**: Identificador del registro| |Atributos de la instancia de Viajero|
 |**POST**|/viajeros|Crear una nueva instancia de la entidad Viajero (CREATE)||Atributos de la instancia de Viajero a crear|Instancia de Viajero creada, incluyendo su nuevo ID|
 |**PUT**|/viajeros/*:viajerosid*|Actualiza una instancia de la entidad Viajero (UPDATE)|**@PathParam booksid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
@@ -68,7 +68,7 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 #### Servicios
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
-|**GET** | /ciudades | Lista los registros de Ciudad (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar*Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*| | |
+|**GET** | /ciudades | Lista los registros de Ciudad (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar| | |
 |**GET** | /ciudades/*:ciudadesid* | Obtener los atributos de una instancia de Ciudad(READ) | **@PathParam ciudadesid**: Identificador del registro| |Atributos de la instancia de Ciudad|
 |**POST**|/ciudades|Crear una nueva instancia de la entidad Ciudad (CREATE)||Atributos de la instancia de Ciudad a crear|Instancia de Ciudad creada, incluyendo su nuevo ID|
 |**PUT**|/ciudades/*:ciudadesid*|Actualiza una instancia de la entidad Ciudad (UPDATE)|**@PathParam ciudadesid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
@@ -89,7 +89,7 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 #### Servicios
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
-|**GET** | /ciudades/*:ciudadid*/hoteles | Lista los registros de Hotel (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar*Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*| | |
+|**GET** | /ciudades/*:ciudadid*/hoteles | Lista los registros de Hotel (READ)| **@QueryParam page**: página a consultar **@QueryParam maxRecords**: cantidad de registros a consultar| | |
 |**GET** | /ciudades/*:ciudadid*/hoteles/*:hotelesid* | Obtener los atributos de una instancia de Hotel (READ) | **@PathParam hotelesid**: Identificador del registro| |Atributos de la instancia de Hotel |
 |**POST**| /ciudades/*:ciudadid*/hoteles/ |Crear una nueva instancia de la entidad Hotel (CREATE)||Atributos de la instancia de Hotel a crear | Instancia de Hotel creada, incluyendo su nuevo ID|
 |**PUT**| /ciudades/*:ciudadid*/hoteles/*:hotelesid* |Actualiza una instancia de la entidad Hotel (UPDATE)|**@PathParam hotelesid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
