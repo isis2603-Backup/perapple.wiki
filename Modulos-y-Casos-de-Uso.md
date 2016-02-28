@@ -25,7 +25,7 @@
 |Actor:                    | Usuario.                                                                       |
 |Resumen:                  | El usuario puede agregar un sitio de interés a determinado itinerario.                    | 
 |Precondición:             | El usuario debe estar registrado y logueado.                                    |
-|Curso básico de eventos:  | 1. El usuario busca un sitio de interés.                                 |
+|Curso básico de eventos:  | 1. El usuario busca un sitio de interés en la página Itinerario.                                 |
 |                          | 2. El sistema verifica que el sitio de interes se encuentre en alguna de las ciudades del itinerario.                                                         |
 |                          | 3. El usuario agrega el sitio de interés a su itinerario.               |
 |                          | 4. El sistema verifica que el sitio de interés no se encuentre ya en el itinerario en la misma fecha.                                                         |
