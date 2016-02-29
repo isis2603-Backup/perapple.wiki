@@ -107,6 +107,29 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 
 [Volver arriba](#tabla-de-contenidos)
 
+### Entidad Evento
+#### Estructura de objeto Evento
+```javascript
+{
+    id: '' /*Tipo Long*/, 
+    nombre: '' /*Tipo String*/,
+    fecha: '' /*Tipo Date*/,
+    detalles: '' /*Tipo String*/,
+    imagen: '' /*Tipo String*/
+}
+```
+#### Servicios
+Método|URI|Acción|Parámetros|Cuerpo|Retorno
+|:--:|:--:|:--:|:--:|:--:|:--:|
+|**GET** | /ciudades/*:ciudadid*/eventos |Muestra los eventos existentes (Read)| **@QueryParam page**: página a consultar **@PathParam ciudadid**: Identificador de la ciudad de la cual se quieren mostrar los eventos| | |
+|**GET** | /ciudades/*:ciudadid*/eventos/*:eventoid* | Muestra en detalle todos los atributos acerca de un evento (Read) | **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere buscar el evento **@PathParam eventoid**: Identificador del registro| |Atributos de la instancia de evento |
+|**POST**| /ciudades/*:ciudadid*/eventos/ |Crea un nuevo evento en la ciudad que se desee (Create) | **@PathParam ciudadid**: Identificador de la ciudad en la que se quiere crear el evento |Atributos del evento a crear | Nuevo evento creado, incluyendo su nuevo ID|
+|**PUT**| /ciudades/*:ciudadid*/eventos/*:eventoid* |Actualiza la instancia de un evento en especifico (Update)| **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere actualizar el evento **@PathParam eventoid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**| /ciudades/*:ciudadid*/eventos/*:eventoid* |Borra un evento en el servidor (Delete)|**@PathParam eventoid**: Identificador del evento a eliminar**@PathParam  ciudadid**: Identificador de la ciudad de la que se quiere eliminar el evento ||Lista de registros de Eventos (Eventos)|
+
+[Volver arriba](#tabla-de-contenidos)
+
+
 ### Entidad Sitio de interés
 #### Estructura de objeto Sitio de interés
 ```javascript
