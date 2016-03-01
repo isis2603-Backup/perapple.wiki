@@ -35,11 +35,11 @@ La respuesta del servidor al solicitar una colección presenta el siguiente form
 #### Estructura de objeto Viajero
 ```javascript
 {
-    id: '' /*Tipo Long*/, 
+    id: '' /*Tipo Long*/, /*autogenerado*/
     nombre: '' /*Tipo String*/,
     correo: '' /*Tipo String*/,
     contrasena: '' /*Tipo String*/,
-    foto: '' /*Tipo String*/
+    foto (URL): '' /*Tipo String*/
 }
 ```
 #### Servicios
