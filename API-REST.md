@@ -43,13 +43,13 @@ La respuesta del servidor al solicitar una colección presenta el siguiente form
 }
 ```
 #### Servicios
-Método|URI|Acción|Parámetros|Cuerpo|Retorno
+Método|URL|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |**GET** | /viajeros | Lista los registros de Viajero (READ)| **@QueryParam page**: página a consultar | | |
 |**GET** | /viajeros/*:viajeroid* | Obtener los atributos de una instancia de Viajero(READ) | **@PathParam viajerosid**: Identificador del registro| |Atributos de la instancia de Viajero|
-|**POST**|/viajeros|Crear una nueva instancia de la entidad Viajero (CREATE)||Atributos de la instancia de Viajero a crear|Instancia de Viajero creada, incluyendo su nuevo ID|
-|**PUT**|/viajeros/*:viajerosid*|Actualiza una instancia de la entidad Viajero (UPDATE)|**@PathParam booksid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
-|**DELETE**|/viajeros/*:viajerosid*|Borra instancia de Viajero en el servidor (DELETE)|**@PathParam booksid**: Identificador del registro|**@PathParam authorsid**: Identificador de instancia de Author|Lista de registros de authors(Author)|
+|**POST**|/viajeros|Crear una nueva instancia de la entidad Viajero (CREATE)||Atributos de la instancia de Viajero a crear:nombre, correo, contrasena, foto (URL)|Instancia de Viajero creada, incluyendo su nuevo ID autogenerado |
+|**PUT**|/viajeros/*:viajerosid*|Actualiza una instancia de la entidad Viajero (UPDATE)|**@PathParam viajeroId**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**|/viajeros/*:viajerosid*|Borra instancia de Viajero en el servidor (DELETE)|**@PathParam viajeroId**: Identificador del registro|**@PathParam viajeroId**: Identificador de instancia de Author|Lista de registros de authors(Author)|
 
 [Volver arriba](#tabla-de-contenidos)
 
