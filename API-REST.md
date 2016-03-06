@@ -69,8 +69,8 @@ Método|URL|Acción|Parámetros|Cuerpo|Retorno
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |**GET** | /itinerarios | Lista los registros de Itinerario (READ)| **@QueryParam page**: página a consultar | | |
-|**GET** | /Itinerarios/*:itinerarioid* | Obtener los atributos de una instancia de Itinerario(READ) | **@PathParam itinerariosid**: Identificador del registro| |Atributos de la instancia de Itinerario|
-|**GET** | /Itinerarios/*:itinerarioviajero* | Lista los registros de Itinerario asociados a un viajero particular(READ) | **@PathParam itinerariosviajero**: Identificador del usuario| | |
+|**GET** | /itinerarios/*:itinerarioid* | Obtener los atributos de una instancia de Itinerario(READ) | **@PathParam itinerariosid**: Identificador del registro| |Atributos de la instancia de Itinerario|
+|**GET** | /itinerarios/viajero/*:viajeroid* | Lista los registros de Itinerario asociados a un viajero particular(READ) | **@PathParam itinerariosviajero**: Identificador del usuario| | |
 |**POST**|/itinerarios|Crear una nueva instancia de la entidad Itinerario (CREATE)||Atributos de la instancia de Itinerario a crear|Instancia de Itinerario creada, incluyendo su nuevo ID|
 |**PUT**|/itinerarios/*:itinerariosid*|Actualiza una instancia de la entidad Itinerario (UPDATE)|**@PathParam itinerariosid**: Identificador del registro|Objeto JSON de Itinerario|Instancia de Itinerario actualizada|
 |**DELETE**|/itinerarios/*:itinerariosid*|Borra instancia de Itinerario en el servidor (DELETE)|**@PathParam itinerariosid**: Identificador del registro|||
