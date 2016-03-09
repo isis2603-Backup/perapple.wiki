@@ -79,7 +79,7 @@ Método|URL|Acción|Parámetros|Cuerpo|Retorno
 }
 ```
 ```javascript
-//Sitio
+//SitioDeInteres
 {
     id: '' /*Tipo Long*/, 
     nombre: '' /*Tipo String*/,
