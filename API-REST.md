@@ -46,10 +46,10 @@ La respuesta del servidor al solicitar una colección presenta el siguiente form
 Método|URL|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |**GET** | /viajeros | Lista los registros de Viajero (READ)| **@QueryParam page**: muestra todos los viajeros | | |
-|**GET** | /viajeros/*:viajeroid* | Obtener los atributos de una instancia de Viajero(READ) | **@PathParam viajerosid**: Identificador del viajero| |Atributos de la instancia de Viajero|
+|**GET** | /viajeros/*:viajeroId* | Obtener los atributos de una instancia de Viajero(READ) | **@PathParam viajeroId**: Identificador del viajero| |Atributos de la instancia de Viajero|
 |**POST**|/viajeros|Crear una nueva instancia de la entidad Viajero (CREATE)||Atributos de la instancia de Viajero a crear:nombre, correo, contrasena, foto (URL)|Instancia de Viajero creada, incluyendo su nuevo ID autogenerado |
-|**PUT**|/viajeros/*:viajerosid*|Actualiza una instancia de la entidad Viajero (UPDATE)|**@PathParam viajeroId**: Identificador del viajero|Objeto JSON de Viajero|Instancia de Viajero actualizada|
-|**DELETE**|/viajeros/*:viajerosid*|Borra instancia de Viajero en el servidor (DELETE)|**@PathParam viajeroId**: Identificador del viajero|**@PathParam viajeroId**: Identificador de instancia de viajero||
+|**PUT**|/viajeros/*:viajeroId*|Actualiza una instancia de la entidad Viajero (UPDATE)|**@PathParam viajeroId**: Identificador del viajero|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**|/viajeros/*:viajeroId*|Borra instancia de Viajero en el servidor (DELETE)|**@PathParam viajeroId**: Identificador del viajero|**@PathParam viajeroId**: Identificador de instancia de viajero||
 
 [Volver arriba](#tabla-de-contenidos)
 
