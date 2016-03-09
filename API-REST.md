@@ -65,6 +65,39 @@ Método|URL|Acción|Parámetros|Cuerpo|Retorno
     ciudades: [] /*Colección de registros de Ciudad*/
 }
 ```
+```javascript
+//Ciudad
+{
+    id: '' /*Tipo Long*/, 
+    nombre: '' /*Tipo String*/,
+    detalles: '' /*Tipo String*/,
+    fInicio: '' /*Tipo Date*/,
+    fFin: '' /*Tipo Date*/,
+    imagen: '' /*Tipo String*/,
+    sitios: [] /*Colección de registros de SitioDeInteres*/
+    eventos: [] /*Colección de registros de Evento*/
+}
+```
+```javascript
+//Sitio
+{
+    id: '' /*Tipo Long*/, 
+    nombre: '' /*Tipo String*/,
+    detalles: '' /*Tipo String*/,
+    imagen: '' /*Tipo String*/,
+    fecha: '' /*Tipo Date*/
+}
+```
+```javascript
+//Evento
+{
+    id: '' /*Tipo Long*/, 
+    nombre: '' /*Tipo String*/,
+    detalles: '' /*Tipo String*/,
+    fecha: '' /*Tipo Date*/
+}
+```
+
 #### Servicios
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
