@@ -4,7 +4,7 @@
 
 ##Modulo Ciudad
 
-|Definición Caso de Uso    |                                                                                |
+|Definición Caso de Uso    |   CU-CIUDAD1                                                                             |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Calificar Evento o Sitio de Interés.                                           |
 |Actor:                    | Usuario registrado.                                                            |
@@ -19,7 +19,7 @@
 |Caminos de excepción:     | Paso 2: El evento o sitio de interés a calificar pertenece a un itinerario aún en edición. No se permite su calificación|
 |                          | El usuario cancela la operación de calificación.                               |
 
-|Definicion Caso de Uso    |                                                                                |
+|Definicion Caso de Uso    |     CU-CIUDAD2                                                                           |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Agregar sitio de interés.                                                            |
 |Actor:                    | Usuario.                                                                       |
@@ -34,7 +34,7 @@
 |Caminos de excepción:     | 1. En el paso 4 si el sitio de interés ya se encuentra en el itinerario en la misma fecha se muestra un mensaje al usuario y se cancela la operación.|
 |                          | 2. En el paso 2 si el usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario se muestra un mensaje al usuario y se cancela la operación.                              |
 
-|Definición Caso de Uso    |                                                                                |
+|Definición Caso de Uso    |                   CU-CIUDAD3                                                             |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Agregar evento.                                                   |
 |Actor:                    | Usuario.                                                                       |
@@ -49,7 +49,7 @@
 
 ##Modulo Itinerario
 
-|Definicion Caso de Uso    |                                                                                |
+|Definicion Caso de Uso    |               CU-ITINERARIO1                                                                |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Crear itinerario.                                                              |
 |Actor:                    | Viajero.                                                                       |
@@ -65,7 +65,7 @@
 |                          | 3. Si el caso 3 falla se muestra la excepción "El evento seleccionado no se encuentra disponible entre el rango de fechas especificado o no pertenece a alguna de las ciudades elegidas" |
 |                          | 4.se muestra la excepción "El itinerario no cuenta con al menos una ciudad" si el caso 4 falla                            |
 
-|Definición Caso de Uso    |                                                                                |
+|Definición Caso de Uso    |               CU-ITINERARIO2                                                   |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Agregar ciudad a itinerario                                                     |
 |Actor:                    | Usuario.                                                                       |
@@ -81,7 +81,7 @@
 
 ##Modulo Viajero
 
-|Definicion Caso de Uso    |                                                                                |
+|Definicion Caso de Uso    |                     CU-VIAJERO1                                       |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Crear Usuario Nuevo                                           |
 |Actor:                    | Usuario No registrado.                                                            |
