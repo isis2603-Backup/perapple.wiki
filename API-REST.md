@@ -139,10 +139,10 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |**GET** | /ciudades | Lista los registros de Ciudad (READ)| **@QueryParam page**: página a consultar | | |
-|**GET** | /ciudades/*:ciudadesid* | Obtener los atributos de una instancia de Ciudad(READ) | **@PathParam ciudadesid**: Identificador del registro| |Atributos de la instancia de Ciudad|
+|**GET** | /ciudades/*:ciudadid* | Obtener los atributos de una instancia de Ciudad(READ) | **@PathParam ciudadid**: Identificador del registro| |Atributos de la instancia de Ciudad|
 |**POST**|/ciudades|Crear una nueva instancia de la entidad Ciudad (CREATE)||Atributos de la instancia de Ciudad a crear|Instancia de Ciudad creada, incluyendo su nuevo ID|
-|**PUT**|/ciudades/*:ciudadesid*|Actualiza una instancia de la entidad Ciudad (UPDATE)|**@PathParam ciudadesid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
-|**DELETE**|/ciudades/*:ciudadesid*|Borra instancia de Ciudad en el servidor (DELETE)|**@PathParam ciudadesid**: Identificador del registro|**@PathParam ciudadesid**: Identificador de instancia de Ciudad |Lista de registros de ciudades(Ciudad)|
+|**PUT**|/ciudades/*:ciudadid*|Actualiza una instancia de la entidad Ciudad (UPDATE)|**@PathParam ciudadid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**|/ciudades/*:ciudadid*|Borra instancia de Ciudad en el servidor (DELETE)|**@PathParam ciudadid**: Identificador del registro|**@PathParam ciudadid**: Identificador de instancia de Ciudad |Lista de registros de ciudades(Ciudad)|
 
 [Volver arriba](#tabla-de-contenidos)
 
@@ -183,10 +183,10 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |**GET** | /ciudades/*:ciudadid*/sitios | Lista los registros de Sitio de interés (READ)| **@QueryParam page**: página a consultar **@PathParam ciudadid**: Identificador de la ciudad de la que se quieren ver los sitios de interés| | |
-|**GET** | /ciudades/*:ciudadid*/sitios/*:sitiosid* | Obtener los atributos de una instancia de Sitio de interés (READ) | **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere ver el sitio de interés **@PathParam sitiosid**: Identificador del registro| |Atributos de la instancia de Sitio de interés |
+|**GET** | /ciudades/*:ciudadid*/sitios/*:sitioid* | Obtener los atributos de una instancia de Sitio de interés (READ) | **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere ver el sitio de interés **@PathParam sitioid**: Identificador del registro| |Atributos de la instancia de Sitio de interés |
 |**POST**| /ciudades/*:ciudadid*/sitios/ |Crear una nueva instancia de la entidad Sitio de interés (CREATE) | **@PathParam ciudadid**: Identificador de la ciudad en la que se quiere crear el sitio de interés |Atributos de la instancia de Sitio de interés a crear | Instancia de Sitio de interés creada, incluyendo su nuevo ID|
-|**PUT**| /ciudades/*:ciudadid*/sitios/*:sitiosid* |Actualiza una instancia de la entidad Sitio de interés (UPDATE)| **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere actualizar el sitio de interés **@PathParam sitiosid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
-|**DELETE**| /ciudades/*:ciudadid*/sitios/*:sitiosid* |Borra instancia de Sitio de interés en el servidor (DELETE)|**@PathParam sitiosid**: Identificador de instancia de Sitio de interés **@PathParam  sitioid**: Identificador de la ciudad de la que se quiere eliminar el sitio de interés ||Lista de registros de Sitios de interés (Sitio de Interés)|
+|**PUT**| /ciudades/*:ciudadid*/sitios/*:sitioid* |Actualiza una instancia de la entidad Sitio de interés (UPDATE)| **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere actualizar el sitio de interés **@PathParam sitioid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**| /ciudades/*:ciudadid*/sitios/*:sitioid* |Borra instancia de Sitio de interés en el servidor (DELETE)|**@PathParam sitioid**: Identificador de instancia de Sitio de interés **@PathParam  sitioid**: Identificador de la ciudad de la que se quiere eliminar el sitio de interés ||Lista de registros de Sitios de interés (Sitio de Interés)|
 
 [Volver arriba](#tabla-de-contenidos)
 
@@ -205,10 +205,10 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |**GET** | /ciudades/*:ciudadid*/hoteles | Lista los registros de Hotel (READ)| **@QueryParam page**: página a consultar **@PathParam ciudadid**: Identificador de la ciudad de la que se quieren ver los hoteles| | |
-|**GET** | /ciudades/*:ciudadid*/hoteles/*:hotelesid* | Obtener los atributos de una instancia de Hotel (READ) | **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere ver el hotel **@PathParam hotelesid**: Identificador del registro| |Atributos de la instancia de Hotel |
+|**GET** | /ciudades/*:ciudadid*/hoteles/*:hotelid* | Obtener los atributos de una instancia de Hotel (READ) | **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere ver el hotel **@PathParam hotelid**: Identificador del registro| |Atributos de la instancia de Hotel |
 |**POST**| /ciudades/*:ciudadid*/hoteles/ |Crear una nueva instancia de la entidad Hotel (CREATE) | **@PathParam ciudadid**: Identificador de la ciudad en la que se quiere crear el hotel |Atributos de la instancia de Hotel a crear | Instancia de Hotel creada, incluyendo su nuevo ID|
-|**PUT**| /ciudades/*:ciudadid*/hoteles/*:hotelesid* |Actualiza una instancia de la entidad Hotel (UPDATE)| **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere actualizar el hotel **@PathParam hotelesid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
-|**DELETE**| /ciudades/*:ciudadid*/hoteles/*:hotelesid* |Borra instancia de Hotel en el servidor (DELETE)|**@PathParam hotelesid**: Identificador de instancia de Hotel **@PathParam  ciudadid**: Identificador de la ciudad de la que se quiere eliminar el hotel ||Lista de registros de hoteles (Hotel)|
+|**PUT**| /ciudades/*:ciudadid*/hoteles/*:hotelid* |Actualiza una instancia de la entidad Hotel (UPDATE)| **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere actualizar el hotel **@PathParam hotelid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**| /ciudades/*:ciudadid*/hoteles/*:hotelid* |Borra instancia de Hotel en el servidor (DELETE)|**@PathParam hotelid**: Identificador de instancia de Hotel **@PathParam  ciudadid**: Identificador de la ciudad de la que se quiere eliminar el hotel ||Lista de registros de hoteles (Hotel)|
 
 
 
