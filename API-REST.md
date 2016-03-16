@@ -104,6 +104,8 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |**GET** | /itinerarios | Lista los registros de Itinerario (READ)| **@QueryParam page**: página a consultar | | |
 |**GET** | /itinerarios/*:itinerarioId* | Obtener los atributos de una instancia de Itinerario(READ) | **@PathParam itinerarioId**: Identificador del registro| |Atributos de la instancia de Itinerario|
 |**GET** | /itinerarios/viajero/*:viajeroId* | Lista los registros de Itinerario asociados a un viajero particular(READ) | **@PathParam viajeroId**: Identificador del viajero| | |
+|**GET** | /itinerarios/current | Retorna el itinerario que se esta mostrando actualmente al viajero (READ) | | | |
+|**PUT**|/itinerarios/current |Actualiza la instancia de itinerario actual (UPDATE)|Objeto JSON Itinerario|Instancia de Itinerario actualizada|Instancia de Itinerario actualizada|
 |**POST**|/itinerarios|Crear una nueva instancia de la entidad Itinerario (CREATE)||Atributos de la instancia de Itinerario a crear|Instancia de Itinerario creada, incluyendo su nuevo ID|
 |**PUT**|/itinerarios/*:itinerarioId*|Actualiza una instancia de la entidad Itinerario (UPDATE)|**@PathParam itinerarioId**: Identificador del registro|Objeto JSON de Itinerario|Instancia de Itinerario actualizada|
 |**DELETE**|/itinerarios/*:itinerarioId*|Borra instancia de Itinerario en el servidor (DELETE)|**@PathParam itinerarioId**: Identificador del registro|||
