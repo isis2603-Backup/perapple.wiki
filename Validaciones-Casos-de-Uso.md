@@ -44,6 +44,14 @@
 |                |                                                  | 2. La fecha de visita al sitio de interés está dentro de la fecha de visita a la ciudad. |
 |                |                                                  | 3. En la fecha ingresada no hay otro sitio de interés o evento. |
 |                |                                                  | 4. El sitio de interés no se encuentra ya en esa ciudad. |
+| CU-ITINERARIO5 | Crear linea de tiempo de itinerario. | 1. El itinerario ya existe y fue creado por el viajero. |
+| CU-ITINERARIO6 | Actualizar información de itinerario, ciudad, evento o sitio de interés. | 1. El itinerario, ciudad, evento o sitio de interés ya existe. |
+|                |                                                                          | 2. La ciudad pertenece al itinerario escogido. |
+|                |                                                                          | 3. El evento o el sitio de interés pertenece a la ciudad escogida. |
+|                |                                                                          | 4. No se esta cambiando el ID de ninguno. |
+| CU-ITINERARIO7 | Borrar itinerario, ciudad, evento o sitio de interés. | 1. El itinerario, ciudad, evento o sitio de interés ya existe. |
+|                |                                                       | 2. La ciudad pertenece al itinerario escogido. |
+|                |                                                       | 3. El evento o el sitio de interés pertenece a la ciudad escogida. |
 
 
 ##Modulo Viajero
@@ -53,4 +61,4 @@
 | CU-VIAJERO1 | Crear usuario. | 1. a. |
 |             |                | 2. b. |
 
-
+En todos los casos de uso con actor: viajero, se requiere validar que el usuario esté registrado y con sesión iniciada (excepto en el CU-VIAJERO1). 
