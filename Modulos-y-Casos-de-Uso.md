@@ -191,6 +191,50 @@
 |Caminos de excepción:     | Si alguna de las validaciones falla se muestra un mensaje al viajero y se cancela la operación. |
 |                          | El viajero cancela la operación de agregación. |
 
+|Definicion Caso de Uso    | CU-ITINERARIO5 |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Crear linea de tiempo de itinerario. |
+|Actor:                    | Viajero registrado. |
+|Resumen:                  | El usuario crea la linea de tiempo de un itinerario suyo. | 
+|Precondición:             | Viajero debe estar con sesión iniciada. |
+|                          | El itinerario existe y el viajero es su creador. |
+|Curso básico de eventos:  | 1. El viajero selecciona el itinerario del cual quiere la linea de tiempo. |
+|                          | 2. El viajero selecciona la opción de creación de línea de tiempo. |
+|                          | 3. El sistema crea la línea basado en las ciudades, eventos y sitios que el viajero a agregado previamente al itinerario. |
+|Poscondición:             | Se crea una línea de tiempo para el itinerario determinado.  |
+|Caminos de excepción:     | El viajero cancela la operación de creación. |
+
+|Definición Caso de Uso    | CU-ITINERARIO6 |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Actualizar información de itinerario, ciudad, evento o sitio de interés. |
+|Actor:                    | Viajero registrado. |
+|Resumen:                  | El viajero actualiza los datos de determinado itinerario, ciudad, evento o sitio de interés. | 
+|Precondición:             | El itinerario, ciudad, evento o sitio de interés ya existe. |
+|                          | El viajero debe estar registrado y logueado. |
+|Curso básico de eventos:  | 1. El viajero selecciona el itinerario a actualizar. |
+|                          | 2. En caso de querer actualizar el itinerario, no hace nada. |
+|                          | 2. En caso de querer actualizar la ciudad, el sistema valida que la ciudad pertenezca al itinerario escogido. |
+|                          | 2. En caso de querer actualizar un evento o un sitio de interés, el sistema valida que el evento o sitio pertenezca a la ciudad escogida. |
+|                          | 3. El viajero ingresa la nueva información. |
+|                          | 4. El sistema valida que no se este cambiando el ID. |
+|                          | 5. El sistema actualiza los datos. |
+|Poscondición:             | El itinerario, ciudad, evento o sitio de interés es actualizado. |
+|Caminos de excepción:     | El viajero cancela la operación de actualización. |
+
+|Definición Caso de Uso    | CU-ITINERARIO7 |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Borrar itinerario, ciudad, evento o sitio de interés. |
+|Actor:                    | Viajero registrado. |
+|Resumen:                  | El viajero borra determinado itinerario, ciudad, evento o sitio de interés. | 
+|Precondición:             | La ciudad, evento o sitio de interés ya existe. |
+|                          | El viajero debe estar registrado y logueado. |
+|Curso básico de eventos:  | 1. El viajero selecciona el itinerario. |
+|                          | 2. En caso de querer borrar un evento o un sitio de interés, el sistema valida que el evento o sitio pertenezca a la ciudad escogida. |
+|                          | 2. En caso de querer borrar una ciudad, el sistema valida que la ciudad pertenezca al itinerario escogido. Luego, borra toda la información de eventos y sitios de interés asociados a ella. |
+|                          | 2. En caso de querer borrar un itinerario, el sistema borra toda la información de ciudades asociadas a el. |
+|                          | 3. El sistema borra los datos. |
+|Poscondición:             | El itinerario, ciudad, evento o sitio de interés es borrado. |
+|Caminos de excepción:     | El viajero cancela la operación de eliminación. |
 
 ##Modulo Viajero
 
