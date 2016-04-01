@@ -6,7 +6,7 @@
 
 |Definición Caso de Uso    | CU-CIUDAD1  |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Crear Ciudad. |
+|Nombre caso de uso:       | Crear ciudad. |
 |Actor:                    | Administrador. |
 |Resumen:                  | El administrador crea en la BD de ciudades un nuevo registro con sus características básicas y la lista de eventos y sitios vacía. |
 |Precondición:             | No existe la ciudad a agregar. |
@@ -81,7 +81,7 @@
 |Curso básico de eventos:  | 1. El viajero selecciona el evento a calificar. |
 |                          | 2. El viajero introduce una calificación numérica en una escala de 1 a 5. |
 |                          | 3. El viajero introduce una breve descripción de su opinión del evento.|
-|                          | 4. El sistema valida que se hayan ingresado los datos introducidos. |  
+|                          | 4. El sistema valida que se hayan ingresado todos los datos. |  
 |                          | 5. El sistema agrega la calificación a la lista de calificaciones de ese evento. La calificación incluye los datos básicos del usuario que la realiza. |
 |Poscondición:             | El evento fue calificado por el viajero. |
 |Caminos de excepción:     | El viajero cancela la operación de calificación. |
