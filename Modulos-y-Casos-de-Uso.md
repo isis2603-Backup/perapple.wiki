@@ -129,30 +129,31 @@
 |                          | 4. El sistema valida que la fecha inicial es anterior a la fecha final. |
 |                          | 5. El sistema agrega el itinerario a la lista de itinerarios, asociando a éste el viajero que lo creo. |
 |Poscondición:             | Se crea un nuevo itinerario para el viajero.  |
-|Caminos de excepción:     | 2. Se muestra la excepción "Ya existe itinerario con ese nombre" |
-|                          | 4. Se muestra la excepción "La fecha de inicio es posterior a la de fin" |
+|Caminos de excepción:     | 2. Se muestra la excepción "Ya existe itinerario con ese nombre". |
+|                          | 4. Se muestra la excepción "La fecha de inicio es posterior a la de fin". |
 |                          | El viajero cancela la operación de creación. |
 
-
-
-
-
-
-
-
-|Definición Caso de Uso    |               CU-ITINERARIO2                                                   |
+|Definición Caso de Uso    | CU-ITINERARIO2 |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Agregar ciudad a itinerario                                                     |
-|Actor:                    | Usuario.                                                                       |
-|Resumen:                  | Un usuario desea agregar una ciudad para visitar dentro de su itinerario       |                     
-|Precondiciones:           | Usuario debe estar con sesión iniciada.                                        |
-|                          | Usuario debe tener itinerario creado                                           |
-|Curso básico de eventos:  | 1. El usuario busca la ciudad que desea visitar                                |
-|                          | 2. El usuario elige las fechas en las que va a visitar la ciudad               |
-|                          | 3. El usuario selecciona la ciudad para que haga parte de su itinerario        | 
-|Poscondición:             | La ciudad ha sido agregada al itinerario del usuario.                          |
-|Caminos de excepción:     | 1. Las fechas seleccionadas de visitar a la ciudad no coinciden con las del itinerario.|
-|                          | 2. La ciudad buscada no existe.                                                   |
+|Nombre caso de uso:       | Agregar ciudad a itinerario. |
+|Actor:                    | Viajero registrado. |
+|Resumen:                  | Un viajero agrega una nueva ciudad a su itinerario. |                     
+|Precondición:             | Viajero debe estar con sesión iniciada. |
+|                          | El itinerario ya existe y pertenece al viajero. |
+|Curso básico de eventos:  | 1. El usuario busca la ciudad que desea visitar. |
+|                          | 2. El usuario elige las fechas en las que va a visitar la ciudad. |
+|                          | 3. El sistema valida que la fecha inicial es anterior a la fecha final. |
+|                          | 4. El sistema valida que las fechas entren en el rango de fechas del itinerario. |
+|                          | 5. El sistema valida que en esas fechas no haya otra ciudad del itinerario. | 
+|                          | 6. El sistema valida que la ciudad no exista ya en el itinerario. | 
+|                          | 7. El sistema agrega la ciudad a la lista de ciudades de ese itinerario. | 
+|Poscondición:             | La ciudad ha sido agregada al itinerario del viajero. |
+|Caminos de excepción:     | 1. No existe la ciudad querida en la BD. Se cancela la operación. |
+|                          | 3. Se muestra la excepción "La fecha de inicio es posterior a la de fin". |
+|                          | 4. Se muestra la excepción "Las fechas no pertenecen al rango de fechas del itinerario". |
+|                          | 5. Se muestra la excepción "En esas fechas hay otra ciudad". |
+|                          | 4. Se muestra la excepción "Ya existe esa ciudad en el itinerario". Se cancela la operación. |
+|                          | El viajero cancela la operación de agregación. |
 
 |Definición Caso de Uso    | CU-ITINERARIO4 |
 |--------------------------|--------------------------------------------------------------------------------|
@@ -178,7 +179,7 @@
 
 |Definicion Caso de Uso    |                     CU-VIAJERO1                                       |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Crear Usuario Nuevo                                           |
+|Nombre caso de uso:       | Crear usuario. |
 |Actor:                    | Usuario No registrado.                                                            |
 |Resumen:                  | Un usuario que quiera usar el servicio creará una cuenta personal para ese fin                                           |
 |Precondición:             | Usuario no puede estar con sesión iniciada.                                        |
