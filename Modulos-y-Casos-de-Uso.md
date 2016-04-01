@@ -12,7 +12,8 @@
 |Precondición:             | No existe la ciudad a agregar. |
 |Curso básico de eventos:  | 1. El administrador ingresa la información de la ciudad a crear. |
 |                          | 2. El sistema valida que esa ciudad no exista y que el nuevo ID a asignarle a la ciudad esté disponible. | 
-|Poscondición:             | El evento o sitio de interés fue calificado por el usuario. |
+|                          | 3. El sistema crea el nuevo registro de ciudad en la base de datos. | 
+|Poscondición:             | La ciudad fue creada. |
 |Caminos de excepción:     | El administrador cancela la operación de creación. |
 
 |Definición Caso de Uso    | CU-CIUDAD2 |
@@ -23,7 +24,8 @@
 |Precondición:             | La ciudad en la que es el evento ya existe. |
 |Curso básico de eventos:  | 1. El administrador selecciona la ciudad a la que se agregará el evento. |
 |                          | 2. El administrador ingresa la información de la ciudad a crear. |
-|                          | 3. El sistema valida que el nuevo ID a asignarle al evento esté disponible.. |
+|                          | 3. El sistema valida que el nuevo ID a asignarle al evento esté disponible. |
+|                          | 4. El sistema agrega el nuevo evento creado a la lista de eventos de esa ciudad. |
 |Poscondición:             | El evento es creado en la ciudad. |
 |Caminos de excepción:     | El administrador cancela la operación de creación. |
 
