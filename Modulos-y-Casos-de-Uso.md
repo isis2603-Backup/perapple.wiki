@@ -1,6 +1,6 @@
 ##Casos de Uso
 
-![Diagrama](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/Modulos/todos.png)
+![Diagrama](https://github.com/Uniandes-isis2603-201520/perapple/blob/desarrollo/wiki/imagenes/CasosDeUso/CasosDeUso.png)
 
 ##Modulo Ciudad
 
