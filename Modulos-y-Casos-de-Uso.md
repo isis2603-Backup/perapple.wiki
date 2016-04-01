@@ -155,11 +155,29 @@
 |                          | 4. Se muestra la excepción "Ya existe esa ciudad en el itinerario". Se cancela la operación. |
 |                          | El viajero cancela la operación de agregación. |
 
+|Definición Caso de Uso    | CU-ITINERARIO3 |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Agregar evento a ciudad de itinerario. |
+|Actor:                    | Viajero. |
+|Resumen:                  | El viajero agrega un evento a una determinada ciudad de un determinado itinerario. | 
+|Precondición:             | El viajero debe estar registrado y logueado. |
+|                          | El viajero es el creador del itinerario. |
+|Curso básico de eventos:  | 1. El viajero selecciona la ciudad previamente agregada de su itinerario. |
+|                          | 2. El viajero busca los eventos de esa ciudad y selecciona el deseado. |
+|                          | 3. El viajero escoge la fecha en la que visitará ese evento. |
+|                          | 4. El sistema verifica que la fecha ingresada este dentro de la fecha de visita a la ciudad. |
+|                          | 5. El sistema verifica que en la fecha ingresada no haya otro sitio de interés o evento. |
+|                          | 6. El sistema verifica que el evento no se encuentre ya en esa ciudad. |
+|                          | 7. El viajero agrega el evento a la ciudad de su itinerario. |
+|Poscondición:             | Un evento es agregado a una ciudad de un itinerario. |
+|Caminos de excepción:     | Si alguna de las validaciones falla se muestra un mensaje al viajero y se cancela la operación. |
+|                          | El viajero cancela la operación de agregación. |
+
 |Definición Caso de Uso    | CU-ITINERARIO4 |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Agregar sitio de interés a ciudad de itinerario. |
 |Actor:                    | Viajero. |
-|Resumen:                  | El viajero puede agregar un sitio de interés a una determinada ciudad de un determinado itinerario. | 
+|Resumen:                  | El viajero agrega un sitio de interés a una determinada ciudad de un determinado itinerario. | 
 |Precondición:             | El viajero debe estar registrado y logueado. |
 |                          | El viajero es el creador del itinerario. |
 |Curso básico de eventos:  | 1. El viajero selecciona la ciudad previamente agregada de su itinerario. |
@@ -172,7 +190,6 @@
 |Poscondición:             | Un sitio de interés es agregado a una ciudad de un itinerario. |
 |Caminos de excepción:     | Si alguna de las validaciones falla se muestra un mensaje al viajero y se cancela la operación. |
 |                          | El viajero cancela la operación de agregación. |
-
 
 
 ##Modulo Viajero
