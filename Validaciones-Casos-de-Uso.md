@@ -58,7 +58,9 @@
 
 | **ID Caso de Uso** | **Nombre Caso de Uso** | **Validaciones**|
 |--------------------------|--------------------------|----------------------------------------------------------|
-| CU-VIAJERO1 | Crear usuario. | 1. a. |
-|             |                | 2. b. |
+| CU-VIAJERO1 | Crear usuario. | 1. El correo ingresado no está en uso por otro viajero. |
+|             |                | 2. La contraseña y la confirmación de la contraseña, coinciden. |
+| CU-VIAJERO2 | Actualizar información de la cuenta. | 1. El viajero existe. |
+|             |                                      | 2. No se cambia el correo. |
 
 En todos los casos de uso con actor: viajero, se requiere validar que el usuario esté registrado y con sesión iniciada (excepto en el CU-VIAJERO1). 
