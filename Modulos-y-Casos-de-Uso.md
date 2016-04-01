@@ -119,19 +119,26 @@
 
 |Definicion Caso de Uso    | CU-ITINERARIO1 |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Crear itinerario.                                                              |
-|Actor:                    | Viajero.                                                                       |
-|Resumen:                  | El usuario puede organizar varios itinerarios identificandolos con un nombre, debe definir el rango de fechas y la(s) ciudad(es) a la(s) que desea viajar y su(s) evento(s)                    | 
-|Precondición:             | El usuario debe estar registrado y logueado.                                    |
-|Curso básico de eventos:  | 1.El usuario le coloca un nombre al itinerario                                 |
-|                          | 2.El usuario define el rango de fechas en las que quiere viajar.               |
-|                          | 3.El usuario selecciona la(s) ciudade(s) a la(s) que desea viajar y su(s) evento(s) que esten disponibles entre el rango de fechas indicado                                                         |
-|                          | 4. El usuario guarda su itinerario cuando esté listo                           |
-|Poscondición:             |  uno o más itinerarios organizados completamente por el usuario                |
-|Caminos de excepción:     | 1.Se muestra la excepción "La fecha de partida es anterior a la actual" si la fecha de partida del caso 2 ya pasó.                               |
-|                          | 2. Se muestra la excepción "La fecha de regreso es anterior a la actual" si la fecha de partida del caso 2 ya pasó.                                |
-|                          | 3. Si el caso 3 falla se muestra la excepción "El evento seleccionado no se encuentra disponible entre el rango de fechas especificado o no pertenece a alguna de las ciudades elegidas" |
-|                          | 4.se muestra la excepción "El itinerario no cuenta con al menos una ciudad" si el caso 4 falla                            |
+|Nombre caso de uso:       | Crear itinerario. |
+|Actor:                    | Viajero registrado. |
+|Resumen:                  | El usuario crea un itinerario identificándolo con un nombre. El itinerario se crea dentro de un rango de fechas. | 
+|Precondición:             | Viajero debe estar con sesión iniciada. |
+|Curso básico de eventos:  | 1. El viajero le coloca un nombre al nuevo itinerario. |
+|                          | 2. El sistema valida que no haya otro itinerario con ese nombre. |
+|                          | 3. El viajero define el rango de fechas en las que quiere viajar. |
+|                          | 4. El sistema valida que la fecha inicial es anterior a la fecha final. |
+|                          | 5. El sistema agrega el itinerario a la lista de itinerarios, asociando a éste el viajero que lo creo. |
+|Poscondición:             | Se crea un nuevo itinerario para el viajero.  |
+|Caminos de excepción:     | 2. Se muestra la excepción "Ya existe itinerario con ese nombre" |
+|                          | 4. Se muestra la excepción "La fecha de inicio es posterior a la de fin" |
+|                          | El viajero cancela la operación de creación. |
+
+
+
+
+
+
+
 
 |Definición Caso de Uso    |               CU-ITINERARIO2                                                   |
 |--------------------------|--------------------------------------------------------------------------------|
