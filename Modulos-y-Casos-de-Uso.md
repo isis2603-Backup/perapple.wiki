@@ -256,3 +256,22 @@
 |Caminos de excepción:     | Paso 3: El correo introducido ya está en uso. Debe introducir otro. |
 |                          | Paso 7: Las contraseñas no coinciden. Debe volver a escribirlas. |
 |                          | El viajero cancela la creación. |
+
+|Definicion Caso de Uso    | CU-VIAJERO2 |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Actualizar información de la cuenta. |
+|Actor:                    | Viajero registrado. |
+|Resumen:                  | Un viajero que quiera usar el servicio crea una cuenta personal para ese fin |
+|Precondición:             |  |
+|Curso básico de eventos:  | 1. El viajero selecciona la opción de crear cuenta.  |
+|                          | 2. El viajero introduce un correo. |
+|                          | 3. El sistema valida que este correo no esté en uso por otro viajero. |
+|                          | 4. El usuario introduce sus datos personales. |
+|                          | 5. El usuario introduce una contraseña.|
+|                          | 6. El usuario introduce la confirmación de la contraseña.|
+|                          | 7. El sistema valida que las 2 contraseñas coincidan. |
+|                          | 8. El sistema le crea una nueva cuenta al viajero. |
+|Poscondición:             | El viajero tiene nueva cuenta. |
+|Caminos de excepción:     | Paso 3: El correo introducido ya está en uso. Debe introducir otro. |
+|                          | Paso 7: Las contraseñas no coinciden. Debe volver a escribirlas. |
+|                          | El viajero cancela la creación. |
