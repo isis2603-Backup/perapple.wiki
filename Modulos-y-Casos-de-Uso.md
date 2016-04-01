@@ -4,6 +4,40 @@
 
 ##Modulo Ciudad
 
+|Definición Caso de Uso    | CU-CIUDAD1  |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Crear Ciudad. |
+|Actor:                    | Administrador. |
+|Resumen:                  | El administrador crea en la BD de ciudades un nuevo registro con sus características básicas y la lista de eventos y sitios vacía. |
+|Precondición:             | No existe la ciudad a agregar. |
+|Curso básico de eventos:  | 1. El administrador ingresa la información de la ciudad a crear. |
+|                          | 2. El sistema valida que esa ciudad no exista y que el nuevo ID a asignarle a la ciudad esté disponible. | 
+|Poscondición:             | El evento o sitio de interés fue calificado por el usuario. |
+|Caminos de excepción:     | El administrador cancela la operación de creación. |
+
+|Definición Caso de Uso    | CU-CIUDAD2 |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Crear evento en ciudad. |
+|Actor:                    | Administrador.  |
+|Resumen:                  | El administrador crea un evento en determinada ciudad. | 
+|Precondición:             | La ciudad en la que es el evento ya existe. |
+|Curso básico de eventos:  | 1. El administrador selecciona la ciudad a la que se agregará el evento. |
+|                          | 2. El administrador ingresa la información de la ciudad a crear. |
+|                          | 3. El sistema valida que el nuevo ID a asignarle al evento esté disponible.. |
+|Poscondición:             | El evento es creado en la ciudad. |
+|Caminos de excepción:     | El administrador cancela la operación de creación. |
+
+
+
+
+
+
+
+
+
+
+
+
 |Definición Caso de Uso    |   CU-CIUDAD1                                                                             |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Calificar Evento o Sitio de Interés.                                           |
@@ -34,18 +68,6 @@
 |Caminos de excepción:     | 1. En el paso 4 si el sitio de interés ya se encuentra en el itinerario en la misma fecha se muestra un mensaje al usuario y se cancela la operación.|
 |                          | 2. En el paso 2 si el usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario se muestra un mensaje al usuario y se cancela la operación.                              |
 
-|Definición Caso de Uso    |                   CU-CIUDAD3                                                             |
-|--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Agregar evento.                                                   |
-|Actor:                    | Usuario.                                                                       |
-|Resumen:                  | El usuario puede agregar un evento a determinado itinerario.                   | 
-|Precondición:             | El usuario debe estar registrado y logueado.                                   |
-|Curso básico de eventos:  | 1. El usuario busca un evento en alguna de las ciudades seleccionadas en su itinerario. |
-|                          | 2. El usuario agrega el evento a su itinerario.                                |
-|                          | 3. El usuario guarda los cambios realizados.                                   |
-|Poscondición:             | Un evento es agregado al itinerario.                                           |
-|Caminos de excepción:     | 1. El evento ya se encuentra en el itinerario.|
-|                          | 2. Las fechas del evento no se encuentran en el rango de fechas en que se visita la ciudad. |
 
 ##Modulo Itinerario
 
