@@ -31,9 +31,18 @@
 |--------------------------|--------------------------|----------------------------------------------------------|
 | CU-ITINERARIO1 | Crear itinerario. | 1. No haya otro itinerario de ese viajero con ese nombre. |
 |                                    | 2. La fecha inicial es anterior a la fecha final. |
+| CU-ITINERARIO2 | Agregar ciudad a itinerario. | 1. El itinerario ya existe y fue creado por el viajero. |
+|                |                              | 2. La fecha inicial es anterior a la fecha final. |
+|                |                              | 3. La fecha de visita a la ciudad está dentro de la fecha de visita del itinerario. |
+|                |                              | 4. En las fechas ingresada no hay otra ciudad. |
+|                |                              | 5. La ciudad no se encuentra ya en ese itinerario. |
+| CU-ITINERARIO3 | Agregar evento a ciudad de itinerario. | 1. El viajero es el creador del itinerario. |
+|                |                                        | 2. La fecha de visita al evento está dentro de la fecha de visita a la ciudad. |
+|                |                                        | 3. En la fecha ingresada no hay otro sitio de interés o evento. |
+|                |                                        | 4. El evento no se encuentra ya en esa ciudad. |
 | CU-ITINERARIO4 | Agregar sitio de interés a ciudad de itinerario. | 1. El viajero es el creador del itinerario. |
-|                |                                                  | 2. La fecha de visita al sitio de está dentro de la fecha de visita a la ciudad. |
-|                |                                                  | 3. En la fecha ingresada no haya otro sitio de interés o evento. |
+|                |                                                  | 2. La fecha de visita al sitio de interés está dentro de la fecha de visita a la ciudad. |
+|                |                                                  | 3. En la fecha ingresada no hay otro sitio de interés o evento. |
 |                |                                                  | 4. El sitio de interés no se encuentra ya en esa ciudad. |
 
 
