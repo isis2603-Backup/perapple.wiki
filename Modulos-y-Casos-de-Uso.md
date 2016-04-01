@@ -100,6 +100,20 @@
 |Poscondición:             | El sitio de interés fue calificado por el viajero. |
 |Caminos de excepción:     | El viajero cancela la operación de calificación. |
 
+|Definición Caso de Uso    | CU-CIUDAD8 |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Editar calificación. |
+|Actor:                    | Viajero registrado. |
+|Resumen:                  | Un viajero que haya dado una calificación, la edita. |
+|Precondición:             | Viajero debe estar con sesión iniciada. |
+|                          | Viajero ya había calificado previamente ese evento o sitio de interés. |
+|Curso básico de eventos:  | 1. El viajero selecciona el evento o sitio de interés previamente calificado. |
+|                          | 2. El viajero edita la calificación numérica o la opinión. |
+|                          | 3. El sistema valida que no sean nulos estos campos. |  
+|                          | 4. El sistema actualiza la calificación. |
+|Poscondición:             | La calificación fue actualizada por el viajero. |
+|Caminos de excepción:     | El viajero cancela la operación de actualización de calificación. |
+
 
 ##Modulo Itinerario
 
