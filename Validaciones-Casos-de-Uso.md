@@ -29,11 +29,22 @@
 
 | **ID Caso de Uso** | **Nombre Caso de Uso** | **Validaciones**|
 |--------------------------|--------------------------|----------------------------------------------------------|
+| CU-ITINERARIO1 | Crear itinerario. | 1. No haya otro itinerario de ese viajero con ese nombre. |
+|                                    | 2. La fecha inicial es anterior a la fecha final. |
 | CU-ITINERARIO4 | Agregar sitio de interés a ciudad de itinerario. | 1. El viajero es el creador del itinerario. |
 |                |                                                  | 2. La fecha de visita al sitio de está dentro de la fecha de visita a la ciudad. |
 |                |                                                  | 3. En la fecha ingresada no haya otro sitio de interés o evento. |
 |                |                                                  | 4. El sitio de interés no se encuentra ya en esa ciudad. |
 
+
+##Modulo Viajero
+
+| **ID Caso de Uso** | **Nombre Caso de Uso** | **Validaciones**|
+|--------------------------|--------------------------|----------------------------------------------------------|
+| CU-ITINERARIO4 | Agregar sitio de interés a ciudad de itinerario. | 1. El viajero es el creador del itinerario. |
+|                |                                                  | 2. La fecha de visita al sitio de está dentro de la fecha de visita a la ciudad. |
+|                |                                                  | 3. En la fecha ingresada no haya otro sitio de interés o evento. |
+|                |                                                  | 4. El sitio de interés no se encuentra ya en esa ciudad. |
 
 
 
