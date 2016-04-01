@@ -44,7 +44,19 @@
 |Poscondición:             | El sitio de interés es creado en la ciudad. |
 |Caminos de excepción:     | El administrador cancela la operación de creación. |
 
-
+|Definición Caso de Uso    | CU-CIUDAD3 |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Crear sitio de interés en ciudad. |
+|Actor:                    | Administrador.  |
+|Resumen:                  | El administrador crea un sitio de interés en determinada ciudad. | 
+|Precondición:             | La ciudad en la que está el sitio de interés ya existe. |
+|                          | El sitio de interés no existe en esa ciudad. |
+|Curso básico de eventos:  | 1. El administrador selecciona la ciudad a la que se agregará el sitio de interés. |
+|                          | 2. El administrador ingresa la información del sitio de interés a crear. |
+|                          | 3. El sistema valida que el nuevo ID a asignarle al sitio de interés esté disponible. |
+|                          | 4. El sistema agrega el nuevo sitio de interés creado a la lista de sitios de esa ciudad. |
+|Poscondición:             | El sitio de interés es creado en la ciudad. |
+|Caminos de excepción:     | El administrador cancela la operación de creación. |
 
 
 
@@ -71,7 +83,7 @@
 
 ##Modulo Itinerario
 
-|Definicion Caso de Uso    |               CU-ITINERARIO1                                                                |
+|Definicion Caso de Uso    | CU-ITINERARIO1 |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Crear itinerario.                                                              |
 |Actor:                    | Viajero.                                                                       |
@@ -101,20 +113,23 @@
 |Caminos de excepción:     | 1. Las fechas seleccionadas de visitar a la ciudad no coinciden con las del itinerario.|
 |                          | 2. La ciudad buscada no existe.                                                   |
 
-|Definicion Caso de Uso    |     CU-CIUDAD2                                                                           |
+|Definicion Caso de Uso    | CU-ITINERARIO4 |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Agregar sitio de interés.                                                            |
-|Actor:                    | Usuario.                                                                       |
-|Resumen:                  | El usuario puede agregar un sitio de interés a determinado itinerario.                    | 
-|Precondición:             | El usuario debe estar registrado y logueado.                                    |
-|Curso básico de eventos:  | 1. El usuario busca un sitio de interés en la página Itinerario.                                 |
-|                          | 2. El sistema verifica que el sitio de interes se encuentre en alguna de las ciudades del itinerario.                                                         |
-|                          | 3. El usuario agrega el sitio de interés a su itinerario.               |
-|                          | 4. El sistema verifica que el sitio de interés no se encuentre ya en el itinerario en la misma fecha.                                                         |
-|                          | 5. El usuario guarda los cambios realizados.                                                         |
-|Poscondición:             |  Un sitio de interés es agregado al itinerario.                |
-|Caminos de excepción:     | 1. En el paso 4 si el sitio de interés ya se encuentra en el itinerario en la misma fecha se muestra un mensaje al usuario y se cancela la operación.|
-|                          | 2. En el paso 2 si el usuario intenta agregar un sitio de interés de una ciudad que no está en su itinerario se muestra un mensaje al usuario y se cancela la operación.                              |
+|Nombre caso de uso:       | Agregar sitio de interés a ciudad de itinerario. |
+|Actor:                    | Viajero. |
+|Resumen:                  | El viajero puede agregar un sitio de interés a una determinada ciudad de un determinado itinerario. | 
+|Precondición:             | El viajero debe estar registrado y logueado. |
+|                          | El viajero es el creador del itinerario. |
+|Curso básico de eventos:  | 1. El viajero selecciona la ciudad previamente agregada de su itinerario. |
+|                          | 2. El viajero busca los sitios de interés de esa ciudad y selecciona el deseado. |
+|                          | 3. El viajero escoge la fecha en la que visitará ese sitio de interés. |
+|                          | 4. El sistema verifica que la fecha ingresada este dentro de la fecha de visita a la ciudad. |
+|                          | 5. El sistema verifica que en la fecha ingresada no haya otro sitio de interés o evento. |
+|                          | 6. El sistema verifica que el sitio de interés no se encuentre ya en esa ciudad. |
+|                          | 6. El viajero agrega el sitio de interés a la ciudad de su itinerario. |
+|Poscondición:             | Un sitio de interés es agregado a una ciudad de un itinerario. |
+|Caminos de excepción:     | Si alguna de las validaciones falla se muestra un mensaje al viajero y se cancela la operación. |
+|                          | El viajero cancela la operación de agregación. |
 
 
 
