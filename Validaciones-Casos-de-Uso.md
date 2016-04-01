@@ -2,17 +2,25 @@
 
 | **ID Caso de Uso** | **Nombre Caso de Uso** | **Validaciones**|
 |--------------------------|--------------------------|----------------------------------------------------------|
-| CU-CIUDAD1 | Crear Ciudad. | 1. La ciudad a crear no existe. |
+| CU-CIUDAD1 | Crear ciudad. | 1. La ciudad a crear no existe. |
 |            |               | 2. El nuevo ID a asignar a la ciudad está disponible. |
-| CU-CIUDAD2 | Crear Evento en Ciudad. | 1. La ciudad a la que se le agregará el evento ya existe. |
+| CU-CIUDAD2 | Crear evento en ciudad. | 1. La ciudad a la que se le agregará el evento ya existe. |
 |            |                         | 2. El nuevo evento no existe en esa ciudad. |
 |            |                         | 3. El nuevo ID a asignar al evento está disponible. |
-| CU-CIUDAD3 | Crear Sitio de Interés en Ciudad. | 1. La ciudad a la que se le agregará el sitio de interés ya existe. |
+| CU-CIUDAD3 | Crear sitio de interés en ciudad. | 1. La ciudad a la que se le agregará el sitio de interés ya existe. |
 |            |                                   | 2. El nuevo sitio de interés no existe en esa ciudad. |
 |            |                                   | 3. El nuevo ID a asignar al sitio de interés está disponible. |
 | CU-CIUDAD4 | Actualizar información de ciudad, evento o sitio de interés. | 1. La ciudad, evento o sitio de interés ya existe. |
 |            |                                                              | 2. El evento o sitio de interés existe en la ciudad determinada. |
 |            |                                                              | 3. No se actualiza el ID. |
+| CU-CIUDAD5 | Borrar ciudad, evento o sitio de interés. | 1. La ciudad, evento o sitio de interés ya existe. |
+|            |                                           | 2. El evento o sitio de interés existe en la ciudad determinada. |
+| CU-CIUDAD6 | Calificar evento. | 1. El evento ya existe. |
+|            |                   | 2. El evento pertenece a un itinerario del viajero. |
+|            |                   | 3. La calificación numérica y el comentario no son nulos. |
+| CU-CIUDAD7 | Calificar sitio de interés. | 1. El sitio de interés ya existe. |
+|            |                             | 2. El sitio de interés pertenece a un itinerario del viajero. |
+|            |                             | 3. La calificación numérica y el comentario no son nulos. |
 
 
 ##Modulo Itinerario
