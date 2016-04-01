@@ -55,12 +55,22 @@
 |                          | 2. En caso de querer actualizar un evento o un sitio de interés, el sistema valida que el evento o sitio pertenezca a la ciudad escogida. |
 |                          | 3. El administrador ingresa la nueva información. |
 |                          | 4. El sistema valida que no se este cambiando el ID. |
-|                          | 4. El sistema actualiza los datos. |
+|                          | 5. El sistema actualiza los datos. |
 |Poscondición:             | La ciudad, evento o sitio de interés es actualizada. |
-|Caminos de excepción:     | El administrador cancela la operación de creación. |
+|Caminos de excepción:     | El administrador cancela la operación de actualización. |
 
-
-
+|Definición Caso de Uso    | CU-CIUDAD5 |
+|--------------------------|--------------------------------------------------------------------------------|
+|Nombre caso de uso:       | Borrar ciudad, evento o sitio de interés. |
+|Actor:                    | Administrador. |
+|Resumen:                  | El administrador borra determinada ciudad, evento o sitio de interés. | 
+|Precondición:             | La ciudad, evento o sitio de interés ya existe. |
+|Curso básico de eventos:  | 1. El administrador selecciona la ciudad. |
+|                          | 2. En caso de querer borrar un evento o un sitio de interés, el sistema valida que el evento o sitio pertenezca a la ciudad escogida. |
+|                          | 2. En caso de querer borrar una ciudad, el sistema borra toda la información de eventos y sitios de interés asociados a ella. |
+|                          | 3. El sistema borra los datos. |
+|Poscondición:             | La ciudad, evento o sitio de interés es borrada. |
+|Caminos de excepción:     | El administrador cancela la operación de eliminación. |
 
 
 
