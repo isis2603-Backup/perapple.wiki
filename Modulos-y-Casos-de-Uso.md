@@ -238,21 +238,21 @@
 
 ##Modulo Viajero
 
-|Definicion Caso de Uso    |                     CU-VIAJERO1                                       |
+|Definicion Caso de Uso    | CU-VIAJERO1 |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Crear usuario. |
-|Actor:                    | Usuario No registrado.                                                            |
-|Resumen:                  | Un usuario que quiera usar el servicio creará una cuenta personal para ese fin                                           |
-|Precondición:             | Usuario no puede estar con sesión iniciada.                                        |
-|Curso básico de eventos:  | 1. El usuario selecciona la opción de crear cuenta.             |
-|                          | 2. El usuario introduce un correo.                                                    |
-|                          | 3. El sistema que este correo no esté en uso.              |
-|                          | 4. El usuario introduce un Usuario.|
-|                          | 5. El sistema valida que el Usuario no esté en uso |
-|                          | 6. El usuario introduce una contraseña.|
-|                          | 7. El sistema valida que la contraseña coincida con la introducida antes.                                                          |
-|Poscondición:             | El usuario tiene una cuenta.                    |
-|Caminos de excepción:     | Paso 2: El correo introducido ya está en uso. Debe introducir otro.|
-|                          | El usuario cancela la operación.   
-|                          | Paso 4: el usuario ya está en uso. Debe escoger otro.
-|                          | Paso 5: las contraseñas no coinciden. Debe volver a escribirlas.|
+|Actor:                    | Viajero no registrado. |
+|Resumen:                  | Un viajero que quiera usar el servicio crea una cuenta personal para ese fin |
+|Precondición:             |  |
+|Curso básico de eventos:  | 1. El viajero selecciona la opción de crear cuenta.  |
+|                          | 2. El viajero introduce un correo. |
+|                          | 3. El sistema valida que este correo no esté en uso por otro viajero. |
+|                          | 4. El usuario introduce sus datos personales. |
+|                          | 5. El usuario introduce una contraseña.|
+|                          | 6. El usuario introduce la confirmación de la contraseña.|
+|                          | 7. El sistema valida que las 2 contraseñas coincidan. |
+|                          | 8. El sistema le crea una nueva cuenta al viajero. |
+|Poscondición:             | El viajero tiene nueva cuenta. |
+|Caminos de excepción:     | Paso 3: El correo introducido ya está en uso. Debe introducir otro. |
+|                          | Paso 7: Las contraseñas no coinciden. Debe volver a escribirlas. |
+|                          | El viajero cancela la creación. |
