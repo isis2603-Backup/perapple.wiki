@@ -21,6 +21,8 @@
 | CU-CIUDAD7 | Calificar sitio de interés. | 1. El sitio de interés ya existe. |
 |            |                             | 2. El sitio de interés pertenece a un itinerario del viajero. |
 |            |                             | 3. La calificación numérica y el comentario no son nulos. |
+| CU-CIUDAD8 | Editar calificación. | 1. El evento o sitio de interés ya había sido previamente calificado por el viajero. |
+|            |                      | 2. La calificación numérica y el comentario no son nulos. |
 
 
 ##Modulo Itinerario
