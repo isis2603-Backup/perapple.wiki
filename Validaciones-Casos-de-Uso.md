@@ -7,9 +7,12 @@
 | CU-CIUDAD2 | Crear Evento en Ciudad. | 1. La ciudad a la que se le agregará el evento ya existe. |
 |            |                         | 2. El nuevo evento no existe en esa ciudad. |
 |            |                         | 3. El nuevo ID a asignar al evento está disponible. |
-| CU-CIUDAD3 | Crear Sitio de Interés en Ciudad. | 1. La ciudad a la que se le agregará el sitio de interésya existe. |
+| CU-CIUDAD3 | Crear Sitio de Interés en Ciudad. | 1. La ciudad a la que se le agregará el sitio de interés ya existe. |
 |            |                                   | 2. El nuevo sitio de interés no existe en esa ciudad. |
 |            |                                   | 3. El nuevo ID a asignar al sitio de interés está disponible. |
+| CU-CIUDAD4 | Actualizar información de ciudad, evento o sitio de interés. | 1. La ciudad, evento o sitio de interés ya existe. |
+|            |                                                              | 2. El evento o sitio de interés existe en la ciudad determinada. |
+|            |                                                              | 3. No se actualiza el ID. |
 
 
 ##Modulo Itinerario
