@@ -19,7 +19,7 @@
 |Definición Caso de Uso    | CU-CIUDAD2 |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Crear evento en ciudad. |
-|Actor:                    | Administrador.  |
+|Actor:                    | Administrador. |
 |Resumen:                  | El administrador crea un evento en determinada ciudad. | 
 |Precondición:             | La ciudad en la que es el evento ya existe. |
 |                          | El evento no existe en esa ciudad. |
@@ -44,18 +44,19 @@
 |Poscondición:             | El sitio de interés es creado en la ciudad. |
 |Caminos de excepción:     | El administrador cancela la operación de creación. |
 
-|Definición Caso de Uso    | CU-CIUDAD3 |
+|Definición Caso de Uso    | CU-CIUDAD4 |
 |--------------------------|--------------------------------------------------------------------------------|
-|Nombre caso de uso:       | Crear sitio de interés en ciudad. |
-|Actor:                    | Administrador.  |
-|Resumen:                  | El administrador crea un sitio de interés en determinada ciudad. | 
-|Precondición:             | La ciudad en la que está el sitio de interés ya existe. |
-|                          | El sitio de interés no existe en esa ciudad. |
-|Curso básico de eventos:  | 1. El administrador selecciona la ciudad a la que se agregará el sitio de interés. |
-|                          | 2. El administrador ingresa la información del sitio de interés a crear. |
-|                          | 3. El sistema valida que el nuevo ID a asignarle al sitio de interés esté disponible. |
-|                          | 4. El sistema agrega el nuevo sitio de interés creado a la lista de sitios de esa ciudad. |
-|Poscondición:             | El sitio de interés es creado en la ciudad. |
+|Nombre caso de uso:       | Actualizar información de ciudad, evento o sitio de interés. |
+|Actor:                    | Administrador. |
+|Resumen:                  | El administrador actualiza los datos de determinada ciudad, evento o sitio de interés. | 
+|Precondición:             | La ciudad, evento o sitio de interés ya existe. |
+|Curso básico de eventos:  | 1. El administrador selecciona la ciudad a actualizar. |
+|                          | 2. En caso de querer actualizar la ciudad, no hace nada. |
+|                          | 2. En caso de querer actualizar un evento o un sitio de interés, el sistema valida que el evento o sitio pertenezca a la ciudad escogida. |
+|                          | 3. El administrador ingresa la nueva información. |
+|                          | 4. El sistema valida que no se este cambiando el ID. |
+|                          | 4. El sistema actualiza los datos. |
+|Poscondición:             | La ciudad, evento o sitio de interés es actualizada. |
 |Caminos de excepción:     | El administrador cancela la operación de creación. |
 
 
@@ -63,7 +64,8 @@
 
 
 
-|Definición Caso de Uso    |   CU-CIUDAD1                                                                             |
+
+|Definición Caso de Uso    |   CU-CIUDAD6                                                                             |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Calificar Evento o Sitio de Interés.                                           |
 |Actor:                    | Usuario registrado.                                                            |
@@ -113,7 +115,7 @@
 |Caminos de excepción:     | 1. Las fechas seleccionadas de visitar a la ciudad no coinciden con las del itinerario.|
 |                          | 2. La ciudad buscada no existe.                                                   |
 
-|Definicion Caso de Uso    | CU-ITINERARIO4 |
+|Definición Caso de Uso    | CU-ITINERARIO4 |
 |--------------------------|--------------------------------------------------------------------------------|
 |Nombre caso de uso:       | Agregar sitio de interés a ciudad de itinerario. |
 |Actor:                    | Viajero. |
@@ -126,7 +128,7 @@
 |                          | 4. El sistema verifica que la fecha ingresada este dentro de la fecha de visita a la ciudad. |
 |                          | 5. El sistema verifica que en la fecha ingresada no haya otro sitio de interés o evento. |
 |                          | 6. El sistema verifica que el sitio de interés no se encuentre ya en esa ciudad. |
-|                          | 6. El viajero agrega el sitio de interés a la ciudad de su itinerario. |
+|                          | 7. El viajero agrega el sitio de interés a la ciudad de su itinerario. |
 |Poscondición:             | Un sitio de interés es agregado a una ciudad de un itinerario. |
 |Caminos de excepción:     | Si alguna de las validaciones falla se muestra un mensaje al viajero y se cancela la operación. |
 |                          | El viajero cancela la operación de agregación. |
