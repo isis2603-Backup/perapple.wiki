@@ -14,7 +14,7 @@
 |                          | 2. El sistema valida la posibilidad de calificación del evento o sitio de interés según su pertenencia a un itinerario del usuario finalizado.                                                      |
 |                          | 3. El usuario introduce una calificación en una escala de 1 a 5.               |
 |                          | 4. El usuario introduce una breve descripción de su opinión del evento o sitio.|
-|                          | 5. El sistema valida los datos introducidos y guarda la calificación para el evento o sitio de interés                                                                                            |
+|                          | 5. El sistema valida los datos introducidos y guarda la calificación para el evento o sitio de interés. La calificación incluye los datos básicos del usuario que la realiza.                           |
 |Poscondición:             | El evento o sitio de interés fue calificado por el usuario.                    |
 |Caminos de excepción:     | Paso 2: El evento o sitio de interés a calificar pertenece a un itinerario aún en edición. No se permite su calificación|
 |                          | El usuario cancela la operación de calificación.                               |
