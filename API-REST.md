@@ -29,6 +29,11 @@ La respuesta del servidor al solicitar una colección presenta el siguiente form
 ```javascript
 [{}, {}, {}, {}, {}, {}]
 ```
+## Tabla de convenciones (representaciónes JSON)
+|**Tipo**| **Definición**| **Convención**|
+|**Minimum**| Contiene únicamente los atributos de la clase.|(M)|
+|**Basic**| Contiene todo lo de la representación **Minimum** y las relaciones muchos a uno y uno a uno| (B)|
+|**Full**| Contiene todo lo de la representación **Basic** y las colecciones composite|(F)|
 
 ## API de la aplicación MisVacaciones
 ### Entidad Viajero
