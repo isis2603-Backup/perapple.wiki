@@ -147,11 +147,11 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 #### Servicios
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
-|**GET** | /ciudades | Lista los registros de Ciudad (READ)| **@QueryParam page**: página a consultar | | |
-|**GET** | /ciudades/*:ciudadid* | Obtener los atributos de una instancia de Ciudad(READ) | **@PathParam ciudadid**: Identificador del registro| |Atributos de la instancia de Ciudad|
-|**POST**|/ciudades|Crear una nueva instancia de la entidad Ciudad (CREATE)||Atributos de la instancia de Ciudad a crear|Instancia de Ciudad creada, incluyendo su nuevo ID|
-|**PUT**|/ciudades/*:ciudadid*|Actualiza una instancia de la entidad Ciudad (UPDATE)|**@PathParam ciudadid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
-|**DELETE**|/ciudades/*:ciudadid*|Borra instancia de Ciudad en el servidor (DELETE)|**@PathParam ciudadid**: Identificador del registro|**@PathParam ciudadid**: Identificador de instancia de Ciudad |Lista de registros de ciudades(Ciudad)|
+|**GET** | /ciudades (B) | Lista los registros de Ciudad (READ)| **@QueryParam page**: página a consultar | | |
+|**GET** | /ciudades/*:ciudadid* (F) | Obtener los atributos de una instancia de Ciudad(READ) | **@PathParam ciudadid**: Identificador del registro| |Atributos de la instancia de Ciudad|
+|**POST**|/ciudades (F)|Crear una nueva instancia de la entidad Ciudad (CREATE)||Atributos de la instancia de Ciudad a crear|Instancia de Ciudad creada, incluyendo su nuevo ID|
+|**PUT**|/ciudades/*:ciudadid* (F,Integer)|Actualiza una instancia de la entidad Ciudad (UPDATE)|**@PathParam ciudadid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**|/ciudades/*:ciudadid* (Integer)|Borra instancia de Ciudad en el servidor (DELETE)|**@PathParam ciudadid**: Identificador del registro|**@PathParam ciudadid**: Identificador de instancia de Ciudad |Lista de registros de ciudades(Ciudad)|
 
 [Volver arriba](#tabla-de-contenidos)
 
