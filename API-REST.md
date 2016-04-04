@@ -191,11 +191,11 @@ Método|URI|Acción|Parámetros|Cuerpo|Retorno
 #### Servicios
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 |:--:|:--:|:--:|:--:|:--:|:--:|
-|**GET** | /ciudades/*:ciudadid*/sitios | Lista los registros de Sitio de interés (READ)| **@QueryParam page**: página a consultar **@PathParam ciudadid**: Identificador de la ciudad de la que se quieren ver los sitios de interés| | |
-|**GET** | /ciudades/*:ciudadid*/sitios/*:sitioid* | Obtener los atributos de una instancia de Sitio de interés (READ) | **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere ver el sitio de interés **@PathParam sitioid**: Identificador del registro| |Atributos de la instancia de Sitio de interés |
-|**POST**| /ciudades/*:ciudadid*/sitios/ |Crear una nueva instancia de la entidad Sitio de interés (CREATE) | **@PathParam ciudadid**: Identificador de la ciudad en la que se quiere crear el sitio de interés |Atributos de la instancia de Sitio de interés a crear | Instancia de Sitio de interés creada, incluyendo su nuevo ID|
-|**PUT**| /ciudades/*:ciudadid*/sitios/*:sitioid* |Actualiza una instancia de la entidad Sitio de interés (UPDATE)| **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere actualizar el sitio de interés **@PathParam sitioid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
-|**DELETE**| /ciudades/*:ciudadid*/sitios/*:sitioid* |Borra instancia de Sitio de interés en el servidor (DELETE)|**@PathParam sitioid**: Identificador de instancia de Sitio de interés **@PathParam  sitioid**: Identificador de la ciudad de la que se quiere eliminar el sitio de interés ||Lista de registros de Sitios de interés (Sitio de Interés)|
+|**GET** | /ciudades/*:ciudadid*/sitios (Integer,B)| Lista los registros de Sitio de interés (READ)| **@QueryParam page**: página a consultar **@PathParam ciudadid**: Identificador de la ciudad de la que se quieren ver los sitios de interés| | |
+|**GET** | /ciudades/*:ciudadid*/sitios/*:sitioid* (Integer,Integer,F) | Obtener los atributos de una instancia de Sitio de interés (READ) | **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere ver el sitio de interés **@PathParam sitioid**: Identificador del registro| |Atributos de la instancia de Sitio de interés |
+|**POST**| /ciudades/*:ciudadid*/sitios/ (Integer, (F) sitios)|Crear una nueva instancia de la entidad Sitio de interés (CREATE) | **@PathParam ciudadid**: Identificador de la ciudad en la que se quiere crear el sitio de interés |Atributos de la instancia de Sitio de interés a crear | Instancia de Sitio de interés creada, incluyendo su nuevo ID|
+|**PUT**| /ciudades/*:ciudadid*/sitios/*:sitioid* (F)|Actualiza una instancia de la entidad Sitio de interés (UPDATE)| **@PathParam ciudadid**: Identificador de la ciudad de la que se quiere actualizar el sitio de interés **@PathParam sitioid**: Identificador del registro|Objeto JSON de Viajero|Instancia de Viajero actualizada|
+|**DELETE**| /ciudades/*:ciudadid*/sitios/*:sitioid* (Integer,Integer)|Borra instancia de Sitio de interés en el servidor (DELETE)|**@PathParam sitioid**: Identificador de instancia de Sitio de interés **@PathParam  sitioid**: Identificador de la ciudad de la que se quiere eliminar el sitio de interés ||Lista de registros de Sitios de interés (Sitio de Interés)|
 
 [Volver arriba](#tabla-de-contenidos)
 
