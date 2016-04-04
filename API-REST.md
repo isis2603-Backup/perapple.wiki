@@ -34,8 +34,7 @@ La respuesta del servidor al solicitar una colección presenta el siguiente form
 |:--:|:--:|:--:|:--:|:--:|:--:|
 |**Minimum**| Contiene únicamente los atributos de la clase.|(M)| | |
 |**Basic**| Contiene todo lo de la representación **Minimum** y las relaciones muchos a uno y uno a uno| (B)|
-|**Full**| Contiene todo lo de la representación **Basic** y las colecciones composite|(F)|
-|**Integer**| Para el id | (I)||
+|**Full**| Contiene todo lo de la representación **Basic** y las colecciones composite|(F)||
 
 ## API de la aplicación MisVacaciones
 ### Entidad Viajero
