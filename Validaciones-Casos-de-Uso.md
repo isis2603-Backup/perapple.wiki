@@ -30,7 +30,7 @@
 | **ID Caso de Uso** | **Nombre Caso de Uso** | **Validaciones**|
 |--------------------------|--------------------------|----------------------------------------------------------|
 | CU-ITINERARIO1 | Crear itinerario. | 1. No haya otro itinerario de ese viajero con ese nombre. |
-|                                    | 2. La fecha inicial es anterior a la fecha final. |
+|                |                   | 2. La fecha inicial es anterior a la fecha final. |
 | CU-ITINERARIO2 | Agregar ciudad a itinerario. | 1. El itinerario ya existe y fue creado por el viajero. |
 |                |                              | 2. La fecha inicial es anterior a la fecha final. |
 |                |                              | 3. La fecha de visita a la ciudad está dentro de la fecha de visita del itinerario. |
