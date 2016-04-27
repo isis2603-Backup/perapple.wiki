@@ -31,5 +31,5 @@
 
 **Ciclo 4:**
 
-* [Documentos Ciclo 3](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Documentos-Ciclo-3)
-* [Metodología PROBE](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Documentos-Ciclo-3)
+* [Documentos Ciclo 4](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Documentos-Ciclo-4)
+* [Metodología PROBE](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Metodolog%C3%ADa-PROBE)
