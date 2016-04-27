@@ -28,4 +28,4 @@
 
 ##Archivo de la estimación##
 
-Archivo de la estimación [Ver Hoja](https://docs.google.com/spreadsheets/d/1OGJ2cAS_a6z8BB3dVff7yHNe2Zyj5J-7fpJZOCvyvRY/edit?usp=sharing)
+* Archivo de la estimación [Ver Hoja](https://docs.google.com/spreadsheets/d/1OGJ2cAS_a6z8BB3dVff7yHNe2Zyj5J-7fpJZOCvyvRY/edit?usp=sharing)
