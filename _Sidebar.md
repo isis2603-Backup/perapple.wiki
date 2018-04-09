@@ -8,8 +8,8 @@
 
 **Proyecto:**
 
-* [Planeación Semanal] (https://github.com/Uniandes-isis2603-201520/perapple/wiki/Planeaci%C3%B3n)
-* [Matriz de Trazabilidad] (https://github.com/Uniandes-isis2603-201520/perapple/wiki/Matriz-de-Trazabilidad)
+* [Planeación Semanal](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Planeaci%C3%B3n)
+* [Matriz de Trazabilidad](https://github.com/Uniandes-isis2603-201520/perapple/wiki/Matriz-de-Trazabilidad)
 
 
 **Ciclo 1:**
